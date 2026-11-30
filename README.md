@@ -2,7 +2,7 @@
 
 Private, single-page client preview for The Lash Room Academy. `index.html` is a self-contained static page (inline CSS/JS, Google Fonts only).
 
-Live at: https://preview.brandvisionpros.com (Vercel project `lash-room-preview`)
+Live at: https://thelashroomcourse.brandvisionpros.com (Vercel project `lash-room-preview`)
 
 ## Redeploy
 
