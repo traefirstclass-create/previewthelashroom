@@ -6,19 +6,17 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Lash Room Academy Preview</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a boutique lash studio's own academy, pitched to its owner; tender, airy, premium
-   IDEA the studio's ribbon-tied booking card grown into a full school: eye-map pads, lesson cards, a certificate
-   PICTURE an eye map drawn on an under-eye pad (8 to 12 mm zones), the thing students learn in Module 3
-   COLOUR Paola's mauve field, cocoa ink, white and blush paper, ribbon taupe; green only for "done"
-   TYPE Pinyon Script for the logotype, Cormorant Garamond display, Jost text
-   LAYOUT demo bar on top; each view is a full site/app; phones stack title, picture, controls */
-:root{color-scheme:light;--mauve:#76575a;--mauve-d:#5c4345;--cocoa:#3a231b;--ink:#2e1d17;--muted:#6f5a52;--cream:#fbf6f1;--paper:#fff;--blush:#f3e3dd;--blush2:#e7cdc4;--ribbon:#a38f7e;--line:#e6d8d0;--ok:#4f7a5a;--accent:#a8574e}
+/* BRAND matches TheLashRoom Master Lash Course deck and outline (Dec 2026)
+   COLOUR warm cream field, cocoa-brown type, rose-gold accents; green only for "done"
+   TYPE Playfair Display headings, Pinyon Script accents, Montserrat text and tracked caps, Cormorant italic subtitles
+   SHAPES the TLR rose-gold monogram, arch-framed photos and four-point sparkles from the slides */
+:root{color-scheme:light;--mauve:#6e3f2d;--mauve-d:#55301f;--cocoa:#3f2418;--ink:#2e1d17;--muted:#77604f;--cream:#f4ede7;--paper:#fbf8f5;--blush:#efe4dc;--blush2:#dfcbbe;--ribbon:#b08a72;--rose:#a5785f;--line:#e4d6cc;--ok:#4f7a5a;--accent:#9c5539}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--cream);color:var(--ink);font:16px/1.55 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+body{background:var(--cream);color:var(--ink);font:15.5px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.1;letter-spacing:-.005em;color:var(--mauve);margin:0;text-wrap:balance}
 h1{font-size:clamp(34px,5vw,52px)}
 h2{font-size:clamp(28px,3.6vw,40px)}
 h3{font-size:24px}
@@ -57,6 +55,47 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .meter{height:8px;border-radius:9px;background:var(--blush);overflow:hidden;min-width:70px}
 .meter i{display:block;height:100%;background:var(--mauve);border-radius:9px}
+/* brand */
+.eyebrow{font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.sub{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:21px;line-height:1.35;color:var(--muted)}
+.script.rose{color:var(--rose)}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.brand img{width:44px;height:44px;object-fit:contain;flex:none}
+.brand span{font-family:"Playfair Display",Georgia,serif;font-weight:700;letter-spacing:.14em;font-size:15px}
+.mono{display:block;width:clamp(110px,14vw,150px);height:auto;filter:drop-shadow(0 6px 18px #6e3f2d22)}
+.spark{display:flex;align-items:center;gap:14px;color:var(--rose);margin:18px 0}
+.spark:before,.spark:after{content:"";flex:1;height:1px;background:var(--blush2)}
+.arch{border-radius:999px 999px 22px 22px;overflow:hidden;border:1px solid var(--blush2);background:var(--blush);box-shadow:0 0 0 8px var(--paper),0 0 0 9px var(--blush2)}
+.arch img{display:block;width:100%;height:100%;object-fit:cover}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.stats div{background:var(--paper);border:1px solid var(--blush2);border-radius:14px;padding:12px 18px;text-align:center;min-width:104px}
+.stats strong{display:block;font-family:"Playfair Display",Georgia,serif;font-size:30px;line-height:1.1;color:var(--mauve)}
+.stats span{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:26px}
+.part h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:clamp(26px,3vw,34px);text-transform:uppercase}
+.part h3 .script{font-size:.95em;text-transform:none;color:var(--rose);font-weight:400}
+.modc{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-top:14px;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:6px 12px}
+.modc .no{font-family:"Playfair Display",Georgia,serif;font-size:30px;font-weight:700;color:var(--rose);line-height:1}
+.modc h4{margin:0;font-family:"Playfair Display",Georgia,serif;font-size:19px;color:var(--mauve);line-height:1.25}
+.modc ol{list-style:none;margin:6px 0 0;padding:0;grid-column:2}
+.modc li{display:grid;grid-template-columns:2.6em minmax(0,1fr);padding:3px 0;font-size:14.5px}
+.modc li b{font-weight:600;font-size:12px;color:var(--rose);padding-top:2px}
+.modc li i{font-family:"Cormorant Garamond",serif;font-size:16px;color:var(--muted)}
+.slides{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,32%);gap:16px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;margin-top:20px}
+.slides figure{margin:0;scroll-snap-align:start}
+.slides img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+.slides figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.agreed{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:20px}
+.agreed div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.agreed b{display:block;font-family:"Playfair Display",Georgia,serif;color:var(--mauve);font-size:17px;margin-bottom:4px}
+.quote{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(22px,2.6vw,28px);line-height:1.3;color:var(--mauve);border-left:2px solid var(--ribbon);padding-left:18px;margin:18px 0}
+.time .st-done{color:var(--ok);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:4px}
+.time .st-now{color:var(--accent);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:4px}
+.lessons .mh{padding:10px 16px 6px;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);background:var(--paper);border-bottom:1px solid var(--line)}
+.lessons .lst{max-height:min(70vh,720px);overflow:auto}
+.invest h2,.invest .big,.tier.feature h3,.snav,.facts strong,.login h1{color:#fff}
+.facts strong{color:#fff}
+@media(max-width:900px){.parts{grid-template-columns:minmax(0,1fr)}.slides{grid-auto-columns:minmax(240px,78%)}}
 /* demo bar */
 .demo{position:sticky;top:0;z-index:50;background:var(--cocoa);color:#fff;display:flex;align-items:center;gap:14px;padding:8px max(2vw,12px);flex-wrap:wrap}
 .demo b{font-weight:500;font-size:14px;opacity:.8;white-space:nowrap}
@@ -66,9 +105,8 @@ td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-n
 .view{display:none}
 .view.on{display:block}
 /* pitch */
-.hero{background:var(--mauve);color:#fff}
-.hero .muted{color:#ecdcd6}
-.hero .costs .muted{color:var(--muted)}
+.hero{background:radial-gradient(ellipse at 30% 20%,#fbf7f3 0,var(--cream) 55%,#efe5dd 100%);color:var(--ink)}
+.hero h1{font-size:clamp(40px,5.6vw,66px);text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
 .pitch-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .logo{font-size:38px;line-height:1;color:inherit}
 .costs{background:#fff;color:var(--ink);border-radius:22px;padding:24px}
@@ -89,29 +127,31 @@ td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-n
 .time{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative;margin-top:26px}
 .time div{padding:30px 18px 0 0;border-top:3px solid var(--mauve);position:relative}
 .time div:before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:var(--cream);border:3px solid var(--mauve)}
-.time strong{font-family:"Cormorant Garamond",serif;font-size:24px;display:block}
+.time strong{font-family:"Playfair Display",Georgia,serif;font-size:24px;display:block}
 .invest{background:var(--cocoa);color:#fff}
-.invest .big{font-family:"Cormorant Garamond",serif;font-size:clamp(44px,7vw,72px);line-height:1}
+.invest .big{font-family:"Playfair Display",Georgia,serif;font-size:clamp(44px,7vw,72px);line-height:1}
 /* sales */
 .snav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px max(5vw,16px);background:var(--mauve);color:#fff}
 .snav nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
 .snav nav a{text-decoration:none;opacity:.9}
-.s-hero{background:var(--mauve);color:#fff;padding-top:12px}
-.s-hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
-.s-hero p.lead{font-size:18px;color:#f2e4df;max-width:34em}
+.s-hero{background:radial-gradient(ellipse at 25% 20%,#fbf7f3 0,var(--cream) 60%,#efe5dd 100%);color:var(--ink);padding-top:22px}
+.s-hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.s-hero p.lead{font-size:17px;color:var(--muted);max-width:34em}
+.s-hero .pic{border-radius:28px;overflow:hidden;border:1px solid var(--blush2);box-shadow:0 18px 40px #3f241822}
+.s-hero .pic img{display:block;width:100%;aspect-ratio:5/4;object-fit:cover}
 .eye{background:linear-gradient(#f8ece7,#f1ddd6);border-radius:28px;padding:10px;color:var(--cocoa)}
 .eye svg{width:100%;height:auto;display:block}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:var(--mauve-d);color:#fff}
 .facts div{padding:18px max(2vw,14px);border-right:1px solid #ffffff22}
-.facts strong{font-family:"Cormorant Garamond",serif;font-size:30px;display:block;line-height:1.1}
+.facts strong{font-family:"Playfair Display",Georgia,serif;font-size:30px;display:block;line-height:1.1}
 .curr li{display:grid;grid-template-columns:3.2em minmax(0,1fr) max-content;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .curr ol{list-style:none;padding:0;margin:0}
-.curr .n{font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--mauve)}
+.curr .n{font-family:"Playfair Display",Georgia,serif;font-size:26px;color:var(--mauve)}
 .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .tier{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:10px}
 .tier.feature{background:var(--cocoa);color:#fff;border-color:var(--cocoa)}
 .tier.feature .muted{color:#e4d2cb}
-.tier .price{font-family:"Cormorant Garamond",serif;font-size:48px;line-height:1}
+.tier .price{font-family:"Playfair Display",Georgia,serif;font-size:48px;line-height:1}
 .tier ul{padding-left:18px;margin:4px 0 12px;flex:1}
 .tier.feature .btn{background:#fff;color:var(--cocoa);border-color:#fff}
 .optin{background:var(--blush)}
@@ -129,7 +169,7 @@ summary{cursor:pointer;font-weight:500;font-size:17px}
 .opt.on{border-color:var(--cocoa);background:#fdf9f7}
 .addr{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,.8fr);gap:10px}
 .pk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.6fr) minmax(0,1fr);gap:12px}
-.code{font-family:'Cormorant Garamond',serif;font-size:34px;letter-spacing:.12em;font-weight:600}
+.code{font-family:'Playfair Display',serif;font-size:34px;letter-spacing:.12em;font-weight:600}
 .bump{border:2px dashed var(--ribbon);border-radius:16px;padding:14px;background:#fdf8f5;margin-top:16px}
 .sum td{border:0;padding:6px 0}
 .testmode{background:#fff4d6;color:#6b5000;font-size:14px;padding:8px 12px;border-radius:10px;margin-bottom:14px}
@@ -148,7 +188,7 @@ summary{cursor:pointer;font-weight:500;font-size:17px}
 .admin .side .logo{color:#fff}
 .admin .side .me{border-color:#ffffff22;color:#eadad3}
 .course{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:24px;align-items:start}
-.player{aspect-ratio:16/9;border-radius:18px;background:radial-gradient(circle at 30% 30%,#8f6e70,#4a3233);position:relative;overflow:hidden;color:#fff;display:flex;align-items:center;justify-content:center}
+.player{aspect-ratio:16/9;border-radius:18px;background:radial-gradient(circle at 30% 30%,#8a5a45,#3f2418);position:relative;overflow:hidden;color:#fff;display:flex;align-items:center;justify-content:center}
 .player .pb{position:absolute;left:0;bottom:0;height:5px;background:#fff;width:0;transition:width linear}
 .player .ttl{position:absolute;left:18px;top:14px;font-size:14px;opacity:.85;right:18px}
 .play{width:78px;height:78px;border-radius:50%;border:0;background:#ffffffe6;color:var(--cocoa);display:flex;align-items:center;justify-content:center}
@@ -179,7 +219,7 @@ summary{cursor:pointer;font-weight:500;font-size:17px}
 .send input{flex:1}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px}
 .kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
-.kpi strong{font-family:"Cormorant Garamond",serif;font-size:38px;line-height:1.1;display:block;font-variant-numeric:tabular-nums}
+.kpi strong{font-family:"Playfair Display",Georgia,serif;font-size:38px;line-height:1.1;display:block;font-variant-numeric:tabular-nums}
 .wk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:end;height:250px;margin-top:10px}
 .wk div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:6px;font-size:13px;color:var(--muted)}
 .wk i{display:block;width:100%;max-width:70px;background:var(--mauve);border-radius:8px 8px 3px 3px}
@@ -248,9 +288,9 @@ body{padding-bottom:84px}
 <body>
 
 <div class="demo">
-  <b>Your academy preview</b>
+  <b>TheLashRoom Academy · preview</b>
   <nav class="tabs" id="tabs">
-    <a href="#pitch" data-v="pitch">The Lash Room</a>
+    <a href="#pitch" data-v="pitch">Overview</a>
     <a href="#sales" data-v="sales">Sales page</a>
     <a href="#checkout" data-v="checkout">Checkout</a>
     <a href="#login" data-v="login">Student login</a>
@@ -262,21 +302,103 @@ body{padding-bottom:84px}
 <!-- ============ PITCH ============ -->
 <section class="view" id="v-pitch">
   <div class="hero band">
-    <div class="wrap pitch-top">
+    <div class="wrap pitch-top" style="grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)">
       <div>
-        <div class="logo script">TheLashRoom</div>
-        <p class="muted" style="margin:6px 0 18px">Online Academy · prepared for Paola Martinez by Brand Vision Pros</p>
-        <h1>Your lash course on your own site, not a rented Kajabi page</h1>
-        <p style="font-size:18px;margin-top:16px;color:#f2e4df">One build that the studio owns. Students buy, read the Lash Manual, watch the lessons in order, pass the final test and get their certificate automatically, all under The Lash Room name.</p>
-        <p class="muted small">Every tab above is clickable. The content shown is sample content until we film.</p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
-          <a class="btn light" href="#portal">Walk through as a student</a>
-          <a class="btn ghost" style="color:#fff;border-color:#fff" href="#admin">See your admin</a>
+        <img class="mono" src="assets/monogram.png" alt="TheLashRoom monogram">
+        <p class="eyebrow" style="margin:18px 0 6px">TheLashRoom Academy · Orlando</p>
+        <div class="script rose" style="font-size:clamp(34px,4.4vw,52px);line-height:1">the master lash course</div>
+        <h1 style="margin-top:6px">Your academy, built around your course</h1>
+        <p class="sub" style="margin-top:14px;max-width:30em">Theory · Mannequin Demonstrations · Live Model. Every lesson in your outline, on a site TheLashRoom owns.</p>
+        <div class="stats"><div><strong>8</strong><span>Modules</span></div><div><strong>25</strong><span>Lessons</span></div><div><strong>3</strong><span>Stages</span></div><div><strong>1</strong><span>Certificate</span></div></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px">
+          <a class="btn" href="#portal">Walk through as a student</a>
+          <a class="btn ghost" href="#pitch" data-scroll="p-outline">See the course outline</a>
         </div>
+        <p class="small muted" style="margin-top:14px">Prepared for Paola Martinez by Brand Vision Pros · updated December 2026. Every tab above is clickable.</p>
       </div>
-      <div class="costs">
+      <div class="arch" style="aspect-ratio:372/560;max-width:380px;justify-self:center;width:100%">
+        <img src="assets/paola.jpg" alt="Paola Martinez, lash educator, in her Orlando studio">
+      </div>
+    </div>
+  </div>
+
+  <div class="band" id="p-outline" style="background:var(--paper)">
+    <div class="wrap">
+      <p class="eyebrow">The course outline</p>
+      <h2 style="margin-top:6px">Eight modules, in the order students learn them</h2>
+      <p class="sub" style="margin-top:8px">The portal, sales page and certificate now follow your outline exactly. Lessons unlock one at a time.</p>
+      <div class="parts" id="partsList"></div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <p class="eyebrow">Your lesson visuals</p>
+      <h2 style="margin-top:6px">The slides from your deck pop up inside the lessons</h2>
+      <p class="muted" style="max-width:46em;margin-top:10px">As agreed on Nov 30: slides, pictures and pop-up text instead of a smartboard. These are already designed in your brand and placed in the matching lessons.</p>
+      <div class="slides">
+        <figure><img src="assets/slide-sets.jpg" alt="Slide: the difference between classic, volume and hybrid sets" loading="lazy"><figcaption>3.1 · Types of lash sets</figcaption></figure>
+        <figure><img src="assets/slide-diameter.jpg" alt="Slide: lash extension diameter and thickness guide" loading="lazy"><figcaption>3.3 · Density &amp; diameter</figcaption></figure>
+        <figure><img src="assets/slide-curls.jpg" alt="Slide: curl patterns and styling guide" loading="lazy"><figcaption>4.1 · Curl patterns</figcaption></figure>
+        <figure><img src="assets/slide-growth.jpg" alt="Slide: lash anatomy and hair growth cycle" loading="lazy"><figcaption>5.1 · The lash growth cycle</figcaption></figure>
+        <figure><img src="assets/slide-adhesive.jpg" alt="Slide: your adhesive depends on your client" loading="lazy"><figcaption>6.1 · Understanding lash adhesive</figcaption></figure>
+        <figure><img src="assets/slide-kit.jpg" alt="Slide: what's in your lash kit" loading="lazy"><figcaption>1.2 · Your course materials &amp; lash kit</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="band" style="background:var(--paper)">
+    <div class="wrap">
+      <p class="eyebrow">What we agreed on Nov 30</p>
+      <h2 style="margin-top:6px">Built into the preview</h2>
+      <div class="agreed">
+        <div><b>Lessons unlock in order</b><span class="muted small">Each video must be watched to the end before the next one opens.</span></div>
+        <div><b>Barbicide certification</b><span class="muted small">Lesson 2.2 links students to the Barbicide test by QR code before they move on.</span></div>
+        <div><b>Final test: 8 questions, 80% to pass</b><span class="muted small">Pass and the certificate is issued and emailed automatically.</span></div>
+        <div><b>No student kits at launch</b><span class="muted small">Lesson 1.2 lists exactly what to buy. Kits can be switched on later from your admin.</span></div>
+        <div><b>Pop-up slides and text</b><span class="muted small">Your deck visuals appear on screen during the matching lessons.</span></div>
+        <div><b>Brown palette from your deck</b><span class="muted small">Cream, cocoa brown and rose gold, with your TLR monogram throughout.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>Everything the course needs, built in</h2>
+      <div class="feat" style="margin-top:22px">
+        <div><h3>Sales page and waitlist</h3><p class="muted">One page to send people to from Instagram and the promo reels. Collects emails before launch, sells after.</p><a href="#sales">Open the sales page →</a></div>
+        <div><h3>Checkout with Stripe</h3><p class="muted">Pay in full or in installments, with your terms accepted at purchase. Buyers are signed straight into the course.</p><a href="#checkout">Open checkout →</a></div>
+        <div><h3>Lessons that unlock in order</h3><p class="muted">All 25 lessons, grouped by module. The next one opens only after the last is watched.</p><a href="#portal">Open the portal →</a></div>
+        <div><h3>Final test</h3><p class="muted">Eight multiple-choice questions, 80% to pass, retakes allowed. You can edit the questions any time.</p><a href="#portal" data-jump="test">Take the sample test →</a></div>
+        <div><h3>Automatic certificate</h3><p class="muted">Issued the moment a student passes, with her name, date and a verification ID clients can check. Emailed as a PDF.</p><a href="#portal" data-jump="cert">See a certificate →</a></div>
+        <div><h3>Messages and email</h3><p class="muted">Message one student or email a whole group. Welcome, reminder and congratulations emails run on their own.</p><a href="#admin" data-admin="email">See email tools →</a></div>
+        <div><h3>Your admin login</h3><p class="muted">Prices, students, progress, sales, coupons, and edits to lessons and the test, from your phone.</p><a href="#admin">Open admin →</a></div>
+        <div><h3>Community</h3><p class="muted">A private Facebook group for enrolled students. No extra software to pay for, and they already live there.</p><a href="#portal" data-jump="community">See how it connects →</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band" style="background:var(--paper)">
+    <div class="wrap">
+      <h2>On track for the February launch</h2>
+      <div class="time">
+        <div><span class="st-done">Done</span><strong>December</strong><span class="muted">Filmed in your Orlando studio: theory, mannequin demos and the live model.</span></div>
+        <div><span class="st-now">In progress</span><strong>Late Dec–Jan</strong><span class="muted">Editing the lessons, placing your slides, cutting the promo reels.</span></div>
+        <div><strong>Late January</strong><span class="muted">Lessons, manual and test uploaded. Certificate emails set up. A few past students test it.</span></div>
+        <div><strong>February 2027</strong><span class="muted">Launch. Reels like "What I'd tell myself 8 years ago" and "Trends change, foundation doesn't" point to the sales page.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap pitch-top" style="align-items:start">
+      <div>
+        <h2>Why your own site</h2>
+        <p class="muted" style="margin-top:10px">A rented platform charges every month for as long as the course runs. Your own academy is a one-time build plus a small care plan, and every payment lands in your own Stripe account.</p>
+      </div>
+      <div class="costs" style="border:1px solid var(--line)">
         <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">
-          <h3 style="font-size:26px">Platform cost compared</h3>
+          <h3 style="font-size:24px">Platform cost compared</h3>
           <div class="seg" id="period">
             <button data-p="y1" class="on">Year 1</button><button data-p="y2">Each year after</button><button data-p="y3">3 years</button>
           </div>
@@ -291,46 +413,17 @@ body{padding-bottom:84px}
     </div>
   </div>
 
-  <div class="band">
-    <div class="wrap">
-      <h2>Everything the course needs, built in</h2>
-      <p class="muted" style="max-width:46em;margin-top:10px">Mapped to what we discussed on Nov 23: the Lash Manual comes first, videos unlock in order, a multiple-choice final test, and a certificate that is issued without you lifting a finger.</p>
-      <div class="feat" style="margin-top:22px">
-        <div><h3>Sales page and waitlist</h3><p class="muted">One page to send people to from Instagram and the four promo reels. Collects emails before launch, sells after.</p><a href="#sales">Open the sales page →</a></div>
-        <div><h3>Checkout with Stripe or Square</h3><p class="muted">Pay in full or in installments, a shipping address for kit packages, and your terms accepted at purchase. Buyers are signed straight into the course.</p><a href="#checkout">Open checkout →</a></div>
-        <div><h3>Lessons that unlock in order</h3><p class="muted">The Lash Manual must be read first. Each video unlocks after the one before it.</p><a href="#portal">Open the portal →</a></div>
-        <div><h3>Final test</h3><p class="muted">Multiple choice, a pass mark you choose, unlimited retakes or a limit you set.</p><a href="#portal" data-jump="test">Take the sample test →</a></div>
-        <div><h3>Automatic certificate</h3><p class="muted">Issued the moment a student passes, with her name, date and a verification ID clients can check. Emailed as a PDF.</p><a href="#portal" data-jump="cert">See a certificate →</a></div>
-        <div><h3>Messages and email</h3><p class="muted">Message one student or email a whole group. Welcome, reminder and congratulations emails run on their own.</p><a href="#admin" data-admin="email">See email tools →</a></div>
-        <div><h3>Your admin login</h3><p class="muted">Package prices, students, progress, kits to ship, sales, coupons, and edits to lessons and the test, from your phone.</p><a href="#admin">Open admin →</a></div>
-        <div><h3>Community</h3><p class="muted">A private Facebook group for enrolled students. No extra software to pay for, and they already live there.</p><a href="#portal" data-jump="community">See how it connects →</a></div>
-      </div>
-    </div>
-  </div>
-
   <div class="band addons">
     <div class="wrap">
       <h2>Optional add-ons</h2>
       <p class="muted" style="margin-top:10px">Quoted separately. None are needed for launch.</p>
       <div class="feat" style="margin-top:18px;border-color:var(--blush2)">
         <div style="border-color:var(--blush2)"><h3>AI lash assistant</h3><p class="muted">Answers student questions 24/7 from your manual and lessons only, and passes anything it can't answer to you.</p><a href="#portal" data-jump="ai">Try it →</a></div>
+        <div style="border-color:var(--blush2)"><h3>Student lash kits</h3><p class="muted">Turn on kit packages with shipping addresses and a kits-to-ship list whenever you're ready.</p></div>
         <div style="border-color:var(--blush2)"><h3>Practice-set review</h3><p class="muted">Students upload photos of their mannequin and model sets. You approve them before the certificate unlocks.</p></div>
-        <div style="border-color:var(--blush2)"><h3>Hybrid in-studio day</h3><p class="muted">Sell an online course plus a hands-on day, booked straight into your Acuity calendar.</p></div>
-        <div style="border-color:var(--blush2)"><h3>Graduate referral codes</h3><p class="muted">Each graduate gets a code; you see who sent which student and can reward them.</p></div>
+        <div style="border-color:var(--blush2)"><h3>Hybrid in-studio day</h3><p class="muted">Sell the online course plus a hands-on day, booked straight into your calendar.</p></div>
         <div style="border-color:var(--blush2)"><h3>Spanish edition</h3><p class="muted">The same course, page and certificate in Spanish, if you record or subtitle it.</p></div>
         <div style="border-color:var(--blush2)"><h3>Built-in community feed</h3><p class="muted">Replace the Facebook group later with posts and comments inside the portal.</p></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="band">
-    <div class="wrap">
-      <h2>Ready for the February launch</h2>
-      <div class="time">
-        <div><strong>December</strong><span class="muted">Filming in your studio. Platform build starts at the same time.</span></div>
-        <div><strong>Early January</strong><span class="muted">Last shoot dates, then editing within 2 weeks.</span></div>
-        <div><strong>Late January</strong><span class="muted">Lessons, Lash Manual and test uploaded. A few past students test it.</span></div>
-        <div><strong>February 2027</strong><span class="muted">Launch. One promo reel a week for 30 days, all pointing to the sales page.</span></div>
       </div>
     </div>
   </div>
@@ -340,11 +433,11 @@ body{padding-bottom:84px}
       <div>
         <div class="big">$500 <span style="font-size:.45em">build</span></div>
         <p style="font-size:20px;margin-top:8px">+ $30–$50 a month care plan</p>
-        <p style="color:#e4d2cb">Covers hosting, video streaming, student email sending, security updates, backups and small edits. You own the domain and the code, and every payment lands in your own Stripe or Square account.</p>
+        <p style="color:#e4d2cb">Covers hosting, video streaming, student email sending, security updates, backups and small edits. You own the domain and the code, and every payment lands in your own Stripe account.</p>
       </div>
       <div>
         <p style="font-size:18px">Compared with Kajabi Basic, that keeps about $1,000 to $1,300 in your pocket in year one and $1,500 to $1,800 every year after, with the features your students actually use.</p>
-        <a class="btn light" href="#sales">Start with the sales page →</a>
+        <a class="btn light" href="#sales">See the sales page →</a>
       </div>
     </div>
   </div>
@@ -353,52 +446,54 @@ body{padding-bottom:84px}
 <!-- ============ SALES PAGE ============ -->
 <section class="view" id="v-sales">
   <div class="snav">
-    <div><span class="logo script" style="font-size:32px">TheLashRoom</span> <span style="font-size:14px;opacity:.85">Academy</span></div>
+    <div style="display:flex;align-items:center;gap:10px"><a class="brand" href="#sales"><img src="assets/monogram.png" alt=""><span>THELASHROOM</span></a><span style="font-size:13px;opacity:.85;letter-spacing:.12em">ACADEMY</span></div>
     <nav><a href="#sales" data-scroll="s-curr">Curriculum</a><a href="#sales" data-scroll="s-about">About Paola</a><a href="#sales" data-scroll="s-price">Enroll</a><a href="#login">Student login</a></nav>
   </div>
   <div class="s-hero band">
     <div class="wrap in">
       <div>
-        <h1 style="font-size:clamp(38px,5.4vw,58px)">Learn classic lash extensions from an Orlando lash educator</h1>
-        <p class="lead" style="margin-top:16px">Paola has certified 80+ lash students. Now her training comes to you online: the Lash Manual, step-by-step lessons, three full live-model demonstrations and a certificate when you pass.</p>
+        <p class="eyebrow">TheLashRoom Academy · Orlando</p>
+        <div class="script rose" style="font-size:clamp(36px,4.6vw,54px);line-height:1;margin-top:8px">the master lash course</div>
+        <h1 style="font-size:clamp(34px,4.6vw,52px);margin-top:4px">Learn lash extensions the right way, from theory to a live model</h1>
+        <p class="lead" style="margin-top:16px">Eight years behind the chair and 80+ students certified. Paola teaches the why before the how: classic, hybrid, volume and mega volume sets, on a mannequin and then a live model, with a certificate when you pass.</p>
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px">
-          <a class="btn light" href="#sales" data-scroll="s-price">Enroll now</a>
-          <a class="btn ghost" style="color:#fff;border-color:#fff" href="#sales" data-scroll="s-optin">Get the free eye-map guide</a>
+          <a class="btn" href="#sales" data-scroll="s-price">Enroll now</a>
+          <a class="btn ghost" href="#sales" data-scroll="s-optin">Get the free lash-style guide</a>
         </div>
       </div>
-      <figure class="eye" style="margin:0">
-        <svg id="eyemap" viewBox="0 0 560 330" role="img" aria-label="Lash eye map drawn on an under-eye pad, 8 to 12 millimetre zones"></svg>
-        <figcaption class="small" style="padding:0 12px 8px;color:var(--muted)">A cat-eye map from 8 to 12 mm, the kind students learn in the eye-mapping lesson.</figcaption>
+      <figure style="margin:0">
+        <div class="pic"><img src="assets/lash-result.jpg" alt="Close-up of a finished lash extension set"></div>
+        <figcaption class="small muted" style="margin-top:10px">Filmed in Paola's Orlando studio.</figcaption>
       </figure>
     </div>
   </div>
   <div class="facts">
-    <div><strong>7 modules</strong>about 1 hour of video</div>
-    <div><strong>3 live-model</strong>demonstrations, ~20 min each</div>
-    <div><strong>Lash Manual</strong>e-book included</div>
-    <div><strong>Certificate</strong>issued when you pass</div>
+    <div><strong>8 modules</strong>25 lessons, unlocked in order</div>
+    <div><strong>4 sets</strong>classic, hybrid, volume and mega volume on a mannequin</div>
+    <div><strong>Live model</strong>a full hybrid set, start to finish</div>
+    <div><strong>Certificate</strong>plus Barbicide certification</div>
   </div>
   <div class="band" id="s-curr">
     <div class="wrap two" style="align-items:start">
       <div>
-        <h2>What you'll learn</h2>
-        <p class="muted" style="margin-top:10px">Start with the Lash Manual. Each lesson opens once you finish the one before it, so you build skills in the right order.</p>
+        <p class="eyebrow">Curriculum</p>
+        <h2 style="margin-top:6px">What you'll learn</h2>
+        <p class="sub" style="margin-top:10px">Students learn the why first, so every demonstration makes sense.</p>
+        <p class="muted" style="margin-top:6px">Part one is the theory. Part two takes you from lash health and products to the mannequin, then a live model. Each lesson opens once you finish the one before it.</p>
       </div>
-      <div class="curr"><ol id="currList"></ol></div>
+      <div id="currList"></div>
     </div>
   </div>
-  <div class="band" id="s-about" style="background:#fff">
+  <div class="band" id="s-about" style="background:var(--paper)">
     <div class="wrap two" style="align-items:center">
-      <div class="card" style="background:var(--blush);border:0;text-align:center;padding:40px 24px">
-        <div class="script" style="font-size:56px;color:var(--cocoa);line-height:1">Paola Martinez</div>
-        <p class="muted" style="margin-top:12px">Founder, The Lash Room &amp; The Spa Lash<br>7200 Orange Blossom Trail, Orlando FL 32809</p>
-        <p class="small muted">Her studio photo goes here after the shoot.</p>
-      </div>
+      <div class="arch" style="aspect-ratio:372/520;max-width:360px;justify-self:center;width:100%"><img src="assets/paola.jpg" alt="Paola Martinez" loading="lazy"></div>
       <div>
-        <h2>Meet your educator</h2>
-        <p style="margin-top:14px">Paola specializes in lash extensions, facials and brows, with over seven years in the beauty industry working in Orlando and New York. She has certified more than 80 lash students.</p>
-        <p>This course is filmed in her studio, on a real client, so you see every step at the pace it actually happens.</p>
-        <p class="muted small">@thelashroomx1 · @thespalash</p>
+        <p class="eyebrow">Your instructor</p>
+        <h2 style="margin-top:6px">Meet Paola Martinez</h2>
+        <p style="margin-top:14px">Paola has been lashing for eight years, working in Orlando and New York, and has certified more than 80 lash students. She specializes in lash extensions, facials and brows at The Lash Room and The Spa Lash.</p>
+        <p class="quote">"Learn the why, not just the how. The why is what keeps your clients safe and keeps them coming back."</p>
+        <p>This course is filmed in her studio, on a mannequin and a real client, so you see every step at the pace it actually happens.</p>
+        <p class="muted small">@thelashroomx1 · @thespalash · 7200 Orange Blossom Trail, Orlando FL 32809</p>
       </div>
     </div>
   </div>
@@ -412,8 +507,8 @@ body{padding-bottom:84px}
   <div class="band optin" id="s-optin">
     <div class="wrap two" style="align-items:center">
       <div>
-        <h2>Not ready yet? Get the free eye-map guide</h2>
-        <p class="muted" style="margin-top:10px">A one-page cheat sheet of Paola's go-to maps, plus first notice when enrollment opens in February.</p>
+        <h2>Not ready yet? Get the free lash-style guide</h2>
+        <p class="muted" style="margin-top:10px">A one-page cheat sheet of cat eye, doll eye and open eye styles, plus first notice when enrollment opens in February.</p>
       </div>
       <div>
         <form id="optinForm">
@@ -429,10 +524,12 @@ body{padding-bottom:84px}
     <div class="wrap two" style="align-items:start">
       <h2>Questions</h2>
       <div>
-        <details><summary>Do I need experience?</summary><p class="muted" style="margin-top:8px">No. The course starts with lash theory and the natural lash before any application.</p></details>
+        <details><summary>Do I need experience?</summary><p class="muted" style="margin-top:8px">No. Part one covers foundations, sanitation and lash theory before you pick up a tweezer.</p></details>
+        <details><summary>Does the course include a lash kit?</summary><p class="muted" style="margin-top:8px">Not at launch. Lesson 1.2 walks through every tool and product so you know exactly what to buy.</p></details>
+        <details><summary>What is the Barbicide certification?</summary><p class="muted" style="margin-top:8px">In the sanitation lesson you scan a QR code and complete Barbicide's short disinfection test. You'll need it before moving on.</p></details>
         <details><summary>How do I log in after I buy?</summary><p class="muted" style="margin-top:8px">You're taken straight into the course after checkout. After that, enter your email on the student login page and we send you a one-time sign-in link and code. No password to remember.</p></details>
         <details><summary>How long do I have access?</summary><p class="muted" style="margin-top:8px">Access length is set by Paola, for example 12 months or lifetime.</p></details>
-        <details><summary>How do I get certified?</summary><p class="muted" style="margin-top:8px">Finish every lesson, then pass the final test. Your certificate is generated right away and emailed to you as a PDF.</p></details>
+        <details><summary>How do I get certified?</summary><p class="muted" style="margin-top:8px">Finish all 25 lessons, then pass the 8-question final test with 80% or more. Your certificate is generated right away and emailed to you as a PDF.</p></details>
         <details><summary>Can I pay in installments?</summary><p class="muted" style="margin-top:8px">Yes, choose a payment plan at checkout.</p></details>
         <details><summary>Is there a student community?</summary><p class="muted" style="margin-top:8px">Enrolled students are invited to a private Facebook group with Paola.</p></details>
       </div>
@@ -440,7 +537,7 @@ body{padding-bottom:84px}
   </div>
   <footer class="foot band">
     <div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end">
-      <div><div class="script" style="font-size:36px;color:#fff">TheLashRoom</div>7200 Orange Blossom Trail, Orlando FL 32809</div>
+      <div><a class="brand" href="#sales" style="margin-bottom:8px"><img src="assets/monogram.png" alt=""><span>THELASHROOM ACADEMY</span></a><br>7200 Orange Blossom Trail, Orlando FL 32809</div>
       <div class="small">Terms · Privacy · Refund policy<br>Site by Brand Vision Pros</div>
     </div>
   </footer>
@@ -448,12 +545,12 @@ body{padding-bottom:84px}
 
 <!-- ============ CHECKOUT ============ -->
 <section class="view" id="v-checkout">
-  <div class="snav"><div><span class="logo script" style="font-size:32px">TheLashRoom</span> <span style="font-size:14px;opacity:.85">Academy · Secure checkout</span></div><a href="#sales" style="font-size:15px">← Back to course page</a></div>
+  <div class="snav"><div style="display:flex;align-items:center;gap:10px"><a class="brand" href="#sales"><img src="assets/monogram.png" alt=""><span>THELASHROOM</span></a><span style="font-size:13px;opacity:.85;letter-spacing:.12em">SECURE CHECKOUT</span></div><a href="#sales" style="font-size:15px">← Back to course page</a></div>
   <div class="band">
     <div class="wrap co">
       <form id="coForm" novalidate>
         <div class="testmode">Test mode · no real charge is made in this prototype</div>
-        <h2>Enroll in the Classic Lash Certification</h2>
+        <h2>Enroll in The Master Lash Course</h2>
         <div class="two" style="gap:12px;margin-top:8px">
           <div><label class="f" for="coName">Full name (as it should appear on your certificate)</label><input type="text" id="coName" value="Jasmine Rivera" autocomplete="name"></div>
           <div><label class="f" for="coEmail">Email</label><input type="email" id="coEmail" value="jasmine@example.com" autocomplete="email"></div>
@@ -482,9 +579,9 @@ body{padding-bottom:84px}
             <input type="text" value="12 / 28" aria-label="Expiry">
             <input type="text" value="123" aria-label="CVC" inputmode="numeric">
           </div>
-          <p class="small muted" style="margin:10px 0 0">Card, Apple Pay and Google Pay · Secured by <span id="procName">Stripe</span>. Card details never touch The Lash Room's server.</p>
+          <p class="small muted" style="margin:10px 0 0">Card, Apple Pay and Google Pay · Secured by <span id="procName">Stripe</span>. Card details never touch TheLashRoom's server.</p>
         </div>
-        <label class="check" style="margin-top:16px"><input type="checkbox" id="agree" checked><span class="small">I agree to the course terms, refund policy and model-practice safety guidelines.</span></label>
+        <label class="check" style="margin-top:16px"><input type="checkbox" id="agree" checked><span class="small">I agree to the course terms, refund policy and practice safety guidelines.</span></label>
         <p class="small" id="coErr" style="color:var(--accent);min-height:22px;margin:8px 0 0"></p>
         <button class="btn" type="submit" id="payBtn" style="width:100%;margin-top:4px">Pay & enroll</button>
       </form>
@@ -509,7 +606,7 @@ body{padding-bottom:84px}
 <section class="view" id="v-portal">
   <div class="app">
     <aside class="side" id="pSide">
-      <div class="logo script">TheLashRoom</div>
+      <div class="logo"><span class="brand"><img src="assets/monogram.png" alt=""><span style="font-size:13px">THELASHROOM</span></span></div>
       <button data-p="course" class="on"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M10 9l5 3-5 3z"/></svg>My course</button>
       <button data-p="messages"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Messages</button>
       <button data-p="community"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c1-4 11-4 12 0M14 18c1-3 6-3 7 0"/></svg>Community</button>
@@ -525,8 +622,7 @@ body{padding-bottom:84px}
 <section class="view" id="v-admin">
   <div class="login" id="aLogin">
     <form class="card" id="loginForm">
-      <div class="script" style="font-size:40px;color:var(--cocoa);text-align:center">TheLashRoom</div>
-      <p class="muted" style="text-align:center;margin-top:-4px">Academy admin</p>
+      <img src="assets/monogram.png" alt="TheLashRoom" style="display:block;width:96px;margin:0 auto"><p class="eyebrow" style="text-align:center;margin-top:6px">Academy admin</p>
       <label class="f" for="aEmail">Email</label><input type="email" id="aEmail" value="paola@thelashroomacademy.com">
       <label class="f" for="aPass">Password</label><input type="password" id="aPass" value="demo-password">
       <button class="btn" style="width:100%;margin-top:18px" type="submit">Sign in</button>
@@ -535,7 +631,7 @@ body{padding-bottom:84px}
   </div>
   <div class="app admin" id="aApp" style="display:none">
     <aside class="side" id="aSide">
-      <div class="logo script">TheLashRoom</div>
+      <div class="logo"><span class="brand"><img src="assets/monogram.png" alt=""><span style="font-size:13px">THELASHROOM</span></span></div>
       <button data-a="overview" class="on"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Overview</button>
       <button data-a="students"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Students</button>
       <button data-a="builder"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Course builder</button>
@@ -569,29 +665,35 @@ const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clea
 
 /* ---------- data ---------- */
 const TIERS=[
- {id:'online',kit:false,vis:true,n:'Online certification',p:497,d:'Learn at your own pace',f:['Lash Manual e-book','All 7 video modules','Final test and certificate','Private Facebook group']},
- {id:'kit',kit:true,vis:true,n:'Online + starter kit',p:647,d:'Most popular',f:['Everything in Online','Starter lash kit shipped to you','Practice along with each live-model lesson'],feat:true},
- {id:'hybrid',kit:true,vis:true,n:'Hybrid with studio day',p:997,d:'Online plus hands-on',f:['Everything in Online + kit','One hands-on day in Paola\'s Orlando studio','Booked through her calendar']}
+ {id:'online',kit:false,vis:true,n:'The Master Lash Course',p:647,d:'Full online course',f:['All 8 modules, 25 lessons','Mannequin demos: classic, hybrid, volume, mega volume','Live-model hybrid set, start to finish','Final test and certificate','Private Facebook group'],feat:true},
+ {id:'kit',kit:true,vis:false,n:'Course + starter kit',p:797,d:'After launch',f:['Everything in the course','Starter lash kit shipped to you']},
+ {id:'hybrid',kit:false,vis:true,n:'Course + studio day',p:997,d:'Online plus hands-on',f:['Everything in the online course','One hands-on day in Paola\'s Orlando studio','Booked through her calendar']}
 ];
 const PLANS=[{id:'full',n:'Pay in full',k:1,on:true},{id:'p3',n:'3 monthly payments',k:3,on:true},{id:'p4',n:'4 payments with Klarna or Afterpay',k:4,bnpl:true,on:true}];
-const LESSONS=[
- {id:'manual',m:'Start here',t:'Read the Lash Manual',type:'ebook',dur:'E-book'},
- {id:'intro',m:'Module 1',t:'Welcome and how this course works',type:'video',dur:'~3 min'},
- {id:'theory',m:'Module 2',t:'Lash theory: the natural lash and growth cycle',type:'video',dur:'~3 min'},
- {id:'mapping',m:'Module 3',t:'Eye mapping',type:'video',dur:'~3 min'},
- {id:'retention',m:'Module 4',t:'Retention and aftercare',type:'video',dur:'~3 min'},
- {id:'live1',m:'Module 5',t:'Live model, part 1: prep, isolation and placement',type:'video',dur:'~20 min'},
- {id:'live2',m:'Module 6',t:'Live model, part 2: building the full set',type:'video',dur:'~20 min'},
- {id:'live3',m:'Module 7',t:'Live model, part 3: finishing and client handoff',type:'video',dur:'~20 min'},
- {id:'test',m:'Final',t:'Final test',type:'test',dur:'8 questions · 80% to pass'},
- {id:'cert',m:'Graduate',t:'Your certificate',type:'cert',dur:'Issued automatically'}
+const PARTS=[{n:'part one',t:'The Theory',d:'Students learn the why first, so every demonstration makes sense.',m:[1,2,3,4]},{n:'part two',t:'Care & Practice',d:'From lash health and products to the mannequin, then a live model.',m:[5,6,7,8]}];
+const MODULES=[
+ {no:1,t:'Welcome to TheLashRoom Academy',l:[['1.1','Welcome & Meet Your Instructor'],['1.2','Your Course Materials & Lash Kit','','ebook']]},
+ {no:2,t:'Foundations & Safety',l:[['2.1','Building Your Foundation'],['2.2','Sanitation & Disinfection','with Barbicide certification'],['2.3','What Are Eyelash Extensions?']]},
+ {no:3,t:'Lash Theory: Sets, Dimension & Diameter',l:[['3.1','Types of Lash Sets: Classic, Hybrid, Volume, Mega Volume'],['3.2','Understanding D Levels'],['3.3','Density & Diameter']]},
+ {no:4,t:'Lash Design: Curls, Eye Shapes & Styling',l:[['4.1','Curl Patterns'],['4.2','Understanding Eye Shapes'],['4.3','Lash Styles: Cat Eye, Doll Eye, Open Eye'],['4.4','Practice Exercise: Match the Style','quiz']]},
+ {no:5,t:'Lash Health & Maintenance',l:[['5.1','The Lash Growth Cycle'],['5.2','Lash Refills']]},
+ {no:6,t:'Products & Retention',l:[['6.1','Understanding Lash Adhesive'],['6.2','Humidity, Temperature & Retention']]},
+ {no:7,t:'Mannequin Demonstrations',l:[['7.1','Preparing for Hands-On Practice'],['7.2','Classic Set'],['7.3','Hybrid Set'],['7.4','Volume Set'],['7.5','Mega Volume Set']]},
+ {no:8,t:'Live Model Demonstration',l:[['8.1','Client Prep & Lash Cleansing'],['8.2','Sanitation & Station Setup'],['8.3','Hybrid Set','combines classic and volume technique'],['8.4','Course Complete & Next Steps']]}
 ];
+const SLIDE={'1.2':'kit','3.1':'sets','3.3':'diameter','4.1':'curls','5.1':'growth','6.1':'adhesive'};
+const kindOf=(m,x)=>x[3]==='ebook'?'Course materials + Lash Manual':x[2]==='quiz'?'Practice quiz':m===7&&x[0]!=='7.1'?'Mannequin demo':m===8&&x[0]==='8.3'?'Live model':'Video';
+const LESSONS=[...MODULES.flatMap(M=>M.l.map(x=>({id:x[0],mod:M.no,mt:M.t,m:'Module '+String(M.no).padStart(2,'0'),t:x[0]+' · '+x[1],note:x[2]||'',type:x[3]||'video',dur:x[2]==='with Barbicide certification'?'Video · Barbicide test':kindOf(M.no,x)}))),
+ {id:'test',mod:9,mt:'Final',m:'Final',t:'Final test',type:'test',dur:'8 questions · 80% to pass'},
+ {id:'cert',mod:9,mt:'Final',m:'Graduate',t:'Your certificate',type:'cert',dur:'Issued automatically'}
+];
+const CORE=LESSONS.filter(l=>l.type!=='cert'), PRE=LESSONS.filter(l=>l.type!=='cert'&&l.type!=='test');
 const QUIZ=[
  {q:'In a classic set, how many extensions go on each natural lash?',a:['One','Two','Three to five','As many as the lash will hold'],c:0},
  {q:'Why is each natural lash isolated before an extension is applied?',a:['So the glue dries faster','So lashes don\'t get bonded together, protecting their natural growth','So the set looks fuller','It isn\'t necessary'],c:1},
- {q:'About how far from the eyelid should an extension be placed?',a:['Touching the skin','About 0.5 to 1 mm away','About 5 mm away','At the tip of the natural lash'],c:1},
+ {q:'Which set combines classic and volume technique?',a:['Classic','Hybrid','Mega volume','Strip lashes'],c:1},
  {q:'Which growth phase is a lash in while it is actively growing?',a:['Telogen','Catagen','Anagen','Dormant'],c:2},
- {q:'What is the main purpose of eye mapping?',a:['Choosing glue colour','Planning lengths and curls zone by zone to suit the client\'s eye shape','Counting lashes','Deciding the appointment price'],c:1},
+ {q:'What does the "D" in a 3D or 5D fan refer to?',a:['The curl','The diameter in millimetres','How many extensions are in the fan','The day of the refill'],c:2},
  {q:'Why are natural lashes cleansed before application?',a:['To remove oils and makeup that weaken the bond','To make them longer','To lighten them','It only matters for volume sets'],c:0},
  {q:'Which two conditions most affect how adhesive cures?',a:['Lighting and music','Humidity and temperature','Bed height and pillow','Tweezer brand and tray colour'],c:1},
  {q:'For how long are new clients usually told to keep lashes dry after a set?',a:['1 hour','About 24 hours','2 weeks','They never need to'],c:1}
@@ -600,21 +702,21 @@ const STUDENTS=[
  {n:'Daniela Cruz',t:'online',p:100,last:'Yesterday',wk:1},
  {n:'Kiara Thompson',t:'hybrid',p:100,last:'2 days ago',wk:1},
  {n:'Tiana Brooks',t:'online',p:100,last:'Today',wk:1},
- {n:'Brianna Wells',t:'kit',p:80,last:'Today',wk:2},
+ {n:'Brianna Wells',t:'online',p:80,last:'Today',wk:2},
  {n:'Gabriela Ortiz',t:'hybrid',p:50,last:'3 days ago',wk:2},
  {n:'Mariah Lopez',t:'online',p:30,last:'Today',wk:2},
- {n:'Alexis Moore',t:'kit',p:70,last:'Yesterday',wk:2},
+ {n:'Alexis Moore',t:'online',p:70,last:'Yesterday',wk:2},
  {n:'Sofia Ramirez',t:'online',p:10,last:'6 days ago',wk:3},
  {n:'Ashley Nguyen',t:'online',p:0,last:'Never',wk:3},
- {n:'Nia Jackson',t:'kit',p:40,last:'Today',wk:4},
+ {n:'Nia Jackson',t:'online',p:40,last:'Today',wk:4},
  {n:'Camila Reyes',t:'online',p:20,last:'Yesterday',wk:4}
 ];
 
 /* ---------- state ---------- */
-const S={student:{n:'Jasmine Rivera',e:'jasmine@example.com',t:'kit'},done:new Set(['manual','intro','theory','mapping']),cur:'retention',pview:'course',passed:false,score:null,certId:'LRA-2027-0142',certDate:'',
- tier:'kit',plan:'full',proc:'Stripe',bump:false,bumpP:150,bumpOn:true,code:'482913',
- orders:[{n:'Kiara Thompson',t:'hybrid',addr:'Kissimmee, FL 34741',st:'Shipped',trk:'USPS 9400 1000 0000 0000 1234'},{n:'Brianna Wells',t:'kit',addr:'Tampa, FL 33602',st:'Shipped',trk:'USPS 9400 1000 0000 0000 5678'},{n:'Gabriela Ortiz',t:'hybrid',addr:'Orlando, FL 32839',st:'Shipped',trk:'UPS 1Z999AA10123456784'},{n:'Alexis Moore',t:'kit',addr:'Atlanta, GA 30310',st:'To ship',trk:''},{n:'Nia Jackson',t:'kit',addr:'Brooklyn, NY 11216',st:'To ship',trk:''}],period:'y1',maint:30,aview:'overview',authed:false,pass:80,
- msgs:[{me:false,t:'Welcome to the academy! Start with the Lash Manual. It is the foundation for everything in the videos.',w:'Paola · Feb 2'},{me:true,t:'Thank you! Should I practice on a mannequin before Module 5?',w:'You · Feb 4'},{me:false,t:'Yes, do at least 3 mannequin sets before the live-model lessons. Post your photos in the Facebook group and I\'ll give you notes.',w:'Paola · Feb 4'}],
+const S={student:{n:'Jasmine Rivera',e:'jasmine@example.com',t:'online'},done:new Set(['1.1','1.2','2.1','2.2']),cur:'2.3',pview:'course',passed:false,score:null,certId:'LRA-2027-0142',certDate:'',
+ tier:'online',plan:'full',proc:'Stripe',bump:false,bumpP:150,bumpOn:false,code:'482913',
+ orders:[],period:'y1',maint:30,aview:'overview',authed:false,pass:80,
+ msgs:[{me:false,t:'Welcome to the academy! Watch lesson 1.2 first so you know what\'s in your kit. It\'s the foundation for everything after.',w:'Paola · Feb 2'},{me:true,t:'Thank you! How many mannequin sets should I do before the live model?',w:'You · Feb 4'},{me:false,t:'Do every set in Module 7 at least 3 times before Module 8. Post your photos in the Facebook group and I\'ll give you notes.',w:'Paola · Feb 4'}],
  ai:[{me:false,t:'Hi! I answer from Paola\'s Lash Manual and lessons. Ask me anything about the course.'}],
  fb:false,mods:LESSONS.filter(l=>l.type!=='cert').map(l=>({...l,lock:true,up:true})),
  coupons:[{c:'LAUNCH50',d:'$50 off',u:4},{c:'GRAD10',d:'10% off (graduate referral)',u:2}],
@@ -656,7 +758,7 @@ $('#period').addEventListener('click',e=>{const b=e.target.closest('button');if(
 $('#maint').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.maint=+b.dataset.m;$$('#maint button').forEach(x=>x.classList.toggle('on',x===b));renderBars()});
 document.addEventListener('click',e=>{
   const j=e.target.closest('[data-jump]');
-  if(j){e.preventDefault();if(j.dataset.jump==='test'||j.dataset.jump==='cert'){LESSONS.slice(0,8).forEach(l=>S.done.add(l.id))}
+  if(j){e.preventDefault();if(j.dataset.jump==='test'||j.dataset.jump==='cert'){PRE.forEach(l=>S.done.add(l.id))}
     if(j.dataset.jump==='cert'){S.passed=true;S.done.add('test');stampCert();S.pview='cert'}
     else if(j.dataset.jump==='test'){S.cur='test';S.pview='course'}
     else S.pview=j.dataset.jump;
@@ -667,35 +769,13 @@ document.addEventListener('click',e=>{
   if(sc){e.preventDefault();document.getElementById(sc.dataset.scroll)?.scrollIntoView({behavior:'smooth'})}
 });
 
-/* ---------- eye map picture ---------- */
-function drawEye(){
-  const s=$('#eyemap'), P0=[60,150],P1=[280,250],P2=[500,150];
-  const B=t=>[(1-t)**2*P0[0]+2*(1-t)*t*P1[0]+t*t*P2[0],(1-t)**2*P0[1]+2*(1-t)*t*P1[1]+t*t*P2[1]];
-  const mm=[8,9,10,11,12]; let seed=7; const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
-  let lashes='';
-  for(let i=0;i<86;i++){
-    const t=.03+i/85*.94, b=B(t), z=Math.min(4,Math.floor(t*5)), L=(mm[z]*5.2)+rnd()*5;
-    const a=(90+(.5-t)*78)*Math.PI/180, ex=b[0]+Math.cos(a)*L, ey=b[1]+Math.sin(a)*L;
-    const cx=(b[0]+ex)/2+Math.cos(a-Math.PI/2)*L*.18, cy=(b[1]+ey)/2+Math.sin(a-Math.PI/2)*L*.18;
-    lashes+=`<path d="M${b[0].toFixed(1)} ${b[1].toFixed(1)} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}" stroke="#3a231b" stroke-width="${(1.2+rnd()*.9).toFixed(2)}" fill="none" stroke-linecap="round" opacity="${(.7+rnd()*.3).toFixed(2)}"/>`;
-  }
-  let zones='';
-  for(let z=0;z<5;z++){const t=.1+z*.2,b=B(t);zones+=`<line x1="${b[0]}" y1="58" x2="${b[0]}" y2="${b[1]-6}" stroke="#a38f7e" stroke-dasharray="3 5" stroke-width="1.4"/><circle cx="${b[0]}" cy="40" r="20" fill="#fff" stroke="#a38f7e"/><text x="${b[0]}" y="47" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="21" font-weight="600" fill="#3a231b">${mm[z]}</text>`}
-  s.innerHTML=`
-   <path d="M40 152 Q280 245 520 152 Q300 345 40 152Z" fill="#fff" stroke="#e7cdc4"/>
-   <path d="M40 152 Q280 245 520 152 Q300 345 40 152Z" fill="#f3e3dd" opacity=".35" transform="translate(0 8)"/>
-   <path d="M60 150 Q120 70 280 66 Q440 70 500 150 Q280 250 60 150Z" fill="#e8c9bd"/>
-   <path d="M60 150 Q280 250 500 150" fill="none" stroke="#c9a597" stroke-width="10" opacity=".55"/>
-   <path d="M90 128 Q280 205 470 128" fill="none" stroke="#d4b1a4" stroke-width="2"/>
-   ${zones}${lashes}
-   <path d="M60 150 Q280 250 500 150" fill="none" stroke="#3a231b" stroke-width="3.2" stroke-linecap="round"/>
-   <text x="530" y="47" font-family="Jost,Arial" font-size="15" fill="#6f5a52" text-anchor="end">mm</text>
-   <text x="280" y="305" font-family="Jost,Arial" font-size="15" fill="#6f5a52" text-anchor="middle">under-eye pad</text>`;
-}
+/* ---------- course outline ---------- */
+const partsHTML=()=>PARTS.map(P=>`<div class="part"><h3><span class="script">${P.n}</span>${esc(P.t)}</h3><p class="sub" style="font-size:18px;margin:4px 0 0">${esc(P.d)}</p>${P.m.map(no=>{const M=MODULES[no-1];return `<div class="modc"><span class="no">${String(no).padStart(2,'0')}</span><h4>${esc(M.t)}</h4><ol>${M.l.map(x=>`<li><b>${x[0]}</b><span>${esc(x[1])}${x[2]?` <i>· ${esc(x[2])}</i>`:''}</span></li>`).join('')}</ol></div>`}).join('')}</div>`).join('');
+function renderParts(){$('#partsList').innerHTML=partsHTML()}
 
 /* ---------- sales ---------- */
 function renderSales(){
-  $('#currList').innerHTML=LESSONS.slice(0,9).map((l,i)=>`<li><span class="n">${i===0?'✦':i===8?'✓':i}</span><span>${esc(l.t)}</span><span class="chip">${esc(l.dur)}</span></li>`).join('');
+  $('#currList').innerHTML=partsHTML()+`<div class="modc" style="grid-template-columns:3.2em minmax(0,1fr)"><span class="no">✦</span><h4>Final test &amp; certificate</h4><ol><li><b>✓</b><span>8 questions, 80% to pass. Your certificate is emailed the moment you pass.</span></li></ol></div>`;
   const vis=TIERS.filter(t=>t.vis),p3=PLANS[1].on;
   $('#tiers').style.gridTemplateColumns=`repeat(auto-fit,minmax(min(100%,260px),1fr))`;
   $('#tiers').innerHTML=vis.map(t=>`<div class="tier${t.feat?' feature':''}"><span class="chip${t.feat?' add':''}" style="align-self:flex-start;${t.feat?'background:#fff;color:#3a231b':''}">${esc(t.d)}</span><h3>${esc(t.n)}</h3><div class="price">${money(t.p)}</div><p class="muted small" style="margin:0">${p3?'or 3 payments of '+money(t.p/3):'&nbsp;'}</p><ul>${t.f.map(f=>`<li>${esc(f)}</li>`).join('')}</ul><a class="btn${t.feat?'':' ghost'}" href="#checkout" data-tier="${t.id}">Enroll</a></div>`).join('');
@@ -703,7 +783,7 @@ function renderSales(){
 $('#tiers').addEventListener('click',e=>{const a=e.target.closest('[data-tier]');if(a)S.tier=a.dataset.tier});
 $('#optinForm').addEventListener('submit',e=>{e.preventDefault();const em=$('#optEmail').value.trim();
   if(!/^\S+@\S+\.\S+$/.test(em)){$('#optMsg').textContent='Please enter a valid email.';return}
-  $('#optMsg').textContent='Sent! Check '+em+' for the eye-map guide. (Demo: no email leaves this page.)';e.target.reset()});
+  $('#optMsg').textContent='Sent! Check '+em+' for the lash-style guide. (Demo: no email leaves this page.)';e.target.reset()});
 
 /* ---------- checkout ---------- */
 function renderCheckout(){
@@ -741,7 +821,7 @@ $('#coForm').addEventListener('submit',e=>{e.preventDefault();
   if(!$('#agree').checked){$('#coErr').textContent='Please accept the course terms to continue.';return}
   $('#coErr').textContent='';
   S.student={n,e:em,t:S.tier};
-  S.done=new Set();S.cur='manual';S.passed=false;S.score=null;S.certDate='';S.certId='LRA-2027-0'+(150+STUDENTS.length);
+  S.done=new Set();S.cur='1.1';S.passed=false;S.score=null;S.certDate='';S.certId='LRA-2027-0'+(150+STUDENTS.length);
   STUDENTS.push({n,t:S.tier,p:0,last:'Just now',wk:4});
   if(addr)S.orders.push({n,t:S.tier,addr,st:'To ship',trk:''});
   $('#modalBody').innerHTML=`<div class="script" style="font-size:44px;color:var(--cocoa)">Welcome, ${esc(n.split(' ')[0])}</div><p>Payment received. You're signed in now, and a sign-in link for next time was sent to <b>${esc(em)}</b>.</p>${addr?`<p class="small">Your kit ships to ${esc(addr)}. Tracking comes by email.</p>`:''}<p class="small muted">Behind the scenes: student account created, welcome email queued${addr?', kit order added to Paola\'s shipping list':''}, and Paola sees you in her admin.</p><button class="btn" id="goPortal" style="margin-top:10px">Open my course</button>`;
@@ -772,12 +852,12 @@ const unlocked=i=>LESSONS.slice(0,i).every(l=>l.id==='cert'||S.done.has(l.id))&&
 function stampCert(){if(!S.certDate)S.certDate=fmtDate(new Date())}
 function certHTML(name,date,id){
   return `<div class="cert"><div class="in">
-   <svg viewBox="0 0 120 60" width="96" aria-hidden="true"><path d="M60 30c-14-16-40-20-44-6s22 14 44 6zm0 0c14-16 40-20 44-6s-22 14-44 6z" fill="none" stroke="#a38f7e" stroke-width="2.2"/><path d="M60 30l-16 26M60 30l14 26" stroke="#a38f7e" stroke-width="2.2" fill="none"/><circle cx="60" cy="30" r="5" fill="#a38f7e"/></svg>
-   <div class="script" style="font-size:34px;color:var(--mauve)">TheLashRoom Academy</div>
-   <div style="font-family:'Cormorant Garamond',serif;font-size:clamp(20px,3vw,28px);margin-top:10px">Certificate of Completion</div>
+   <img src="assets/monogram.png" alt="" style="width:84px;display:block;margin:0 auto">
+   <p class="eyebrow" style="margin:6px 0 0">TheLashRoom Academy · Orlando</p>
+   <div style="font-family:'Playfair Display',serif;font-size:clamp(20px,3vw,28px);margin-top:10px">Certificate of Completion</div>
    <p class="muted small" style="margin:14px 0 0">This certifies that</p>
    <div class="nm">${esc(name)}</div>
-   <p style="max-width:32em;margin:0 auto">has completed the <b>Classic Lash Extension Certification</b> course, including the Lash Manual, seven video modules and the final examination.</p>
+   <p style="max-width:32em;margin:0 auto">has completed <b>The Master Lash Course</b>, including eight modules of theory, mannequin and live-model demonstrations, and the final examination.</p>
    <div class="row"><div><div class="sig">Paola Martinez</div><span class="muted">Paola Martinez, Lash Educator</span></div>
    <div style="text-align:right"><b>${esc(date)}</b><br><span class="muted">Certificate ID ${esc(id)}</span></div></div>
   </div></div>`;
@@ -785,26 +865,28 @@ function certHTML(name,date,id){
 function renderPortal(){
   $('#meName').textContent=S.student.n;$('#meEmail').textContent=S.student.e;
   $$('#pSide button').forEach(b=>b.classList.toggle('on',b.dataset.p===S.pview));
-  const m=$('#pMain'),core=LESSONS.slice(0,9),pct=Math.round(core.filter(l=>S.done.has(l.id)).length/core.length*100);
+  const m=$('#pMain'),core=CORE,pct=Math.round(core.filter(l=>S.done.has(l.id)).length/core.length*100);
   if(S.pview==='course'){
     const L=LESSONS.find(l=>l.id===S.cur), idx=LESSONS.indexOf(L);
     let body='';
     if(L.type==='video'){body=`<div class="player" id="player"><div class="ttl">${esc(L.m)} · ${esc(L.t)}</div><button class="play" id="playBtn" aria-label="Play lesson"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg></button><div class="pb" id="pb"></div></div>
-      <h2 style="margin-top:20px">${esc(L.t)}</h2><p class="muted">${esc(L.m)} · ${esc(L.dur)} · filmed in Paola's Orlando studio</p>
-      <p>Lesson notes and the matching Lash Manual pages appear here. Videos stream with protected links so they can't be downloaded or shared.</p>
+      <h2 style="margin-top:20px">${esc(L.t)}</h2><p class="muted">${esc(L.m)} · ${esc(L.mt)} · ${esc(L.dur)}${L.note&&L.note!=='quiz'?' · '+esc(L.note):''}</p>
+      ${L.id==='2.2'?`<div class="card" style="margin:0 0 14px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--blush);border:0"><svg viewBox="0 0 29 29" width="74" height="74" aria-hidden="true" style="background:#fff;padding:5px;border-radius:8px;flex:none"><path fill="#3f2418" d="M0 0h7v7H0zM1 1v5h5V1zM2 2h3v3H2zM22 0h7v7h-7zM23 1v5h5V1zM24 2h3v3h-3zM0 22h7v7H0zM1 23v5h5v-5zM2 24h3v3H2zM9 0h2v2H9zM13 1h2v3h-2zM9 4h3v2H9zM16 3h3v2h-3zM10 8h4v2h-4zM17 7h2v4h-2zM0 9h3v2H0zM5 10h3v2H5zM21 9h3v2h-3zM26 10h3v3h-3zM9 12h2v3H9zM13 13h3v2h-3zM19 13h4v2h-4zM2 14h4v2H2zM24 15h3v2h-3zM10 17h3v3h-3zM15 17h2v2h-2zM19 18h3v3h-3zM9 22h2v3H9zM13 21h3v2h-3zM24 20h2v3h-2zM17 24h3v2h-3zM22 25h3v2h-3zM12 26h3v3h-3zM26 26h3v3h-3z"/></svg><div style="flex:1 1 220px"><b>Barbicide certification</b><p class="small muted" style="margin:4px 0 0">Scan the code and complete Barbicide's free disinfection test, then upload your certificate. The next lesson unlocks once it's in.</p></div></div>`:''}
+      ${SLIDE[L.id]?`<figure style="margin:0 0 14px"><img src="assets/slide-${SLIDE[L.id]}.jpg" alt="Lesson slide" style="width:100%;border-radius:14px;border:1px solid var(--line);display:block"><figcaption class="small muted" style="margin-top:6px">Pops up on screen during this lesson.</figcaption></figure>`:''}
+      <p>Lesson notes appear here. Videos stream with protected links so they can't be downloaded or shared.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="btn" id="doneBtn"${S.done.has(L.id)?'':' disabled'}>${S.done.has(L.id)?'Completed · next lesson':'Mark complete & continue'}</button><span class="small muted" id="watchHint">${S.done.has(L.id)?'':'Press play. The button unlocks once the lesson is watched.'}</span></div>`}
-    else if(L.type==='ebook'){body=`<div class="card" style="display:grid;grid-template-columns:140px minmax(0,1fr);gap:20px;align-items:center"><div style="aspect-ratio:3/4;background:var(--mauve);border-radius:8px;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:8px"><span class="script" style="font-size:26px">The Lash</span><span style="font-family:'Cormorant Garamond',serif;font-size:22px">Manual</span></div><div><h2>Read the Lash Manual first</h2><p class="muted" style="margin-top:8px">Paola's manual covers tools, safety, lash anatomy and terminology. The video lessons unlock once you confirm you've read it.</p><button class="btn ghost sm" id="openBook">Open the manual</button><div id="bookPrev" style="display:none;margin-top:12px" class="small muted">Opens in a page-by-page viewer inside the portal (sample: Paola's PDF goes here).</div></div></div>
-      <label class="check" style="margin-top:18px"><input type="checkbox" id="readChk"${S.done.has('manual')?' checked disabled':''}><span>I've read the Lash Manual</span></label>
-      <button class="btn" id="doneBtn" style="margin-top:14px"${S.done.has('manual')?'':' disabled'}>Continue to Module 1</button>`}
+    else if(L.type==='ebook'){body=`<div class="card" style="display:grid;grid-template-columns:140px minmax(0,1fr);gap:20px;align-items:center"><div style="aspect-ratio:3/4;background:var(--mauve);border-radius:8px;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:8px"><img src="assets/monogram.png" alt="" style="width:64px"><span style="font-family:'Playfair Display',serif;font-size:18px;margin-top:4px">Lash Manual</span></div><div><h2>${esc(L.t)}</h2><p class="muted" style="margin-top:8px">Paola walks through every tool and product in your kit, then you read her Lash Manual: tools, safety, lash anatomy and terminology. The next lessons unlock once you confirm you've read it.</p><button class="btn ghost sm" id="openBook">Open the manual</button><div id="bookPrev" style="display:none;margin-top:12px" class="small muted">Opens in a page-by-page viewer inside the portal (sample: Paola's PDF goes here).</div></div></div>
+      <label class="check" style="margin-top:18px"><input type="checkbox" id="readChk"${S.done.has(L.id)?' checked disabled':''}><span>I've read the Lash Manual</span></label>
+      <button class="btn" id="doneBtn" style="margin-top:14px"${S.done.has(L.id)?'':' disabled'}>Continue to Module 02</button>`}
     else if(L.type==='test'){
       body=`<h2>Final test</h2><p class="muted">${QUIZ.length} questions · ${S.pass}% to pass · retakes allowed</p>`+
       (S.score!==null?`<div class="card" style="margin:10px 0;${S.passed?'border-color:var(--ok)':''}"><b style="font-size:20px">${S.passed?'You passed with '+S.score+'%':'You scored '+S.score+'%'}</b><p class="muted" style="margin:4px 0 0">${S.passed?'Your certificate has been issued and emailed to '+esc(S.student.e)+'.':'You need '+S.pass+'% to pass. Review the lessons and try again.'}</p>${S.passed?'<button class="btn sm" style="margin-top:12px" id="toCert">View certificate</button>':''}</div>`:'')+
       `<form id="quiz">${QUIZ.map((q,i)=>`<div class="q"><b>${i+1}. ${esc(q.q)}</b>${q.a.map((a,j)=>`<label><input type="radio" name="q${i}" value="${j}">${esc(a)}</label>`).join('')}</div>`).join('')}<div class="card" style="margin:16px 0 4px;background:var(--blush);border:0"><label class="f" for="certName" style="margin-top:0">Name on your certificate</label><input type="text" id="certName" value="${esc(S.student.n)}" autocomplete="name"><p class="small muted" style="margin:6px 0 0">Filled in from your enrollment. Check the spelling: this is exactly how it prints.</p></div><p class="small" id="qErr" style="color:var(--accent);min-height:20px"></p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="submit">Submit answers</button><button class="btn ghost" type="button" id="fillQuiz">Demo: fill correct answers</button></div></form><p class="small muted" style="margin-top:12px">Sample questions. Paola writes the final exam.</p>`}
     else body=`<p>Your certificate is ready. <button class="btn sm" id="toCert">Open certificate</button></p>`;
-    m.innerHTML=`<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-end"><div><p class="muted small" style="margin:0">Classic Lash Extension Certification</p><h1 style="font-size:clamp(30px,4vw,40px)">Welcome back, ${esc(S.student.n.split(' ')[0])}</h1></div><button class="btn ghost sm" id="skip">Demo: complete all lessons</button></div>
+    m.innerHTML=`<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-end"><div><p class="eyebrow" style="margin:0">The Master Lash Course</p><h1 style="font-size:clamp(30px,4vw,40px)">Welcome back, ${esc(S.student.n.split(' ')[0])}</h1></div><button class="btn ghost sm" id="skip">Demo: complete all lessons</button></div>
      <div class="prog"><div class="meter"><i style="width:${pct}%"></i></div><b>${pct}% complete</b></div>
      <div class="course"><div>${body}</div>
-     <div class="lessons"><div class="hd"><b>Course content</b><br><span class="small muted">Lessons open in order</span></div>${LESSONS.map((l,i)=>{const ok=unlocked(i),d=S.done.has(l.id)||(l.id==='cert'&&S.passed);return `<button data-l="${l.id}" class="${S.cur===l.id?'cur':''}"${ok?'':' disabled'}><span class="ic${d?' d':''}">${d?'✓':ok?'':'<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>'}</span><span>${esc(l.t)}<small>${esc(l.m)} · ${esc(l.dur)}</small></span></button>`}).join('')}</div></div>`;
+     <div class="lessons"><div class="hd"><b>Course content</b><br><span class="small muted">25 lessons · open in order</span></div><div class="lst">${LESSONS.map((l,i)=>{const ok=unlocked(i),d=S.done.has(l.id)||(l.id==='cert'&&S.passed),hd=i===0||LESSONS[i-1].mod!==l.mod?`<div class="mh">${l.mod<9?esc(l.m)+' · '+esc(l.mt):'Finish'}</div>`:'';return hd+`<button data-l="${l.id}" class="${S.cur===l.id?'cur':''}"${ok?'':' disabled'}><span class="ic${d?' d':''}">${d?'✓':ok?'':'<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>'}</span><span>${esc(l.t)}<small>${esc(l.dur)}</small></span></button>`}).join('')}</div></div></div>`;
     bindCourse(L,idx);
   }
   else if(S.pview==='messages'){
@@ -822,7 +904,7 @@ function renderPortal(){
   else if(S.pview==='ai'){
     m.innerHTML=`<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><h1 style="font-size:40px">Lash assistant</h1><span class="chip add">Add-on</span></div><p class="muted">Answers come only from Paola's Lash Manual and lessons. Anything it can't answer goes to Paola.</p>
      <div class="card"><div class="chat" id="aiChat">${S.ai.map(x=>`<div class="msg${x.me?' me':''}">${esc(x.t)}</div>`).join('')}</div>
-     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">${['Why did my client\'s lashes fall out in a week?','What curl works for hooded eyes?','How do I get my certificate?','Can I use a different glue?'].map(q=>`<button class="btn ghost sm" data-ask="${esc(q)}">${esc(q)}</button>`).join('')}</div>
+     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">${['Why did my client\'s lashes fall out in a week?','What curl works for hooded eyes?','How do I get my certificate?','What\'s the difference between 3D and 5D?'].map(q=>`<button class="btn ghost sm" data-ask="${esc(q)}">${esc(q)}</button>`).join('')}</div>
      <form class="send" id="aiForm"><input type="text" id="aiIn" placeholder="Ask about any lesson" aria-label="Question"><button class="btn">Ask</button></form></div><p class="small muted" style="margin-top:10px">Sample answers for the demo.</p>`;
     $('#aiChat').scrollTop=1e5;
     const ask=q=>{S.ai.push({me:true,t:q});S.ai.push({me:false,t:aiAnswer(q)});renderPortal()};
@@ -839,13 +921,14 @@ function renderPortal(){
 }
 function aiAnswer(q){
   q=q.toLowerCase();
-  if(/fall|retention|week|lost|shed/.test(q))return 'Early fallout usually comes back to prep, isolation or the room. Check that the natural lashes were fully cleansed, each lash was isolated, the extension sat about 0.5–1 mm from the lid, and the room humidity matched the glue\'s range. See Module 4, Retention and aftercare, and the prep section of Live model part 1.';
-  if(/hood|curl|mapping|map|shape/.test(q))return 'For hooded eyes, a curl with more lift helps the lashes clear the lid so they don\'t press against it. Plan it zone by zone with an eye map. Module 3, Eye mapping, walks through how Paola chooses curl and length for different eye shapes.';
+  if(/fall|retention|week|lost|shed/.test(q))return 'Early fallout usually comes back to prep, isolation or the room. Check that the natural lashes were fully cleansed, each lash was isolated, the extension sat about 0.5–1 mm from the lid, and the room humidity matched the glue\'s range. See lesson 6.2, Humidity, Temperature & Retention, and lesson 8.1, Client Prep & Lash Cleansing.';
+  if(/hood|curl|mapping|map|shape|style/.test(q))return 'For hooded eyes, a curl with more lift helps the lashes clear the lid so they don\'t press against it. Lessons 4.1 Curl Patterns and 4.2 Understanding Eye Shapes walk through how Paola chooses curl and style for each eye.';
+  if(/\bd\b|3d|5d|fan|volume/.test(q))return 'The D is the number of extensions in a fan: a 3D fan has three, a 5D fan has five. More D means a fuller, fluffier look and needs finer diameters. See lesson 3.2, Understanding D Levels.';
   if(/cert/.test(q))return 'Finish every lesson, then pass the final test with '+S.pass+'% or more. Your certificate is created right away and emailed to you as a PDF with a verification ID.';
   return 'That one is best answered by Paola directly. I\'ve sent your question to her inbox, and you\'ll get her reply in Messages.';
 }
 function bindCourse(L,idx){
-  $('#skip').onclick=()=>{LESSONS.slice(0,8).forEach(l=>S.done.add(l.id));S.cur='test';renderPortal();toast('Demo: all lessons marked complete')};
+  $('#skip').onclick=()=>{PRE.forEach(l=>S.done.add(l.id));S.cur='test';renderPortal();toast('Demo: all lessons marked complete')};
   $$('.lessons button').forEach(b=>b.onclick=()=>{const id=b.dataset.l;if(id==='cert'){S.pview='cert'}else S.cur=id;renderPortal()});
   const next=()=>{S.done.add(L.id);const n=LESSONS[idx+1];if(n){if(n.id==='cert'){S.pview='cert'}else S.cur=n.id}renderPortal()};
   if(L.type==='video'){
@@ -887,7 +970,7 @@ function renderAdmin(){
     m.innerHTML=head('Good morning, Paola','Sample launch month (February 2027). Live numbers replace these once students enroll.')+
     `<div class="kpis"><div class="kpi"><span class="muted small">Course revenue</span><strong>${money(rev)}</strong></div><div class="kpi"><span class="muted small">Students enrolled</span><strong>${STUDENTS.length}</strong></div><div class="kpi"><span class="muted small">Average progress</span><strong>${avg}%</strong></div><div class="kpi"><span class="muted small">Certificates issued</span><strong>${cert}</strong></div></div>
     <div class="two" style="margin-top:18px"><div class="card"><b>Enrollments by launch week</b><p class="small muted" style="margin:2px 0 0">One promo reel went out each week</p><div class="wk">${wk.map((n,i)=>`<div><b>${n}</b><i style="height:${(n/mx*100).toFixed(0)}%"></i>Week ${i+1}</div>`).join('')}</div></div>
-    <div class="card"><b>Recent activity</b><div style="margin-top:8px">${[['Tiana Brooks passed the final test (100%)','Certificate emailed'],['Nia Jackson enrolled, Online + kit','Paid in full via Stripe'],['Mariah Lopez sent you a message','"Is 40% humidity too low?"'],['Brianna Wells finished Live model, part 2','80% complete'],['Ashley Nguyen hasn\'t logged in for 7 days','Reminder email sent automatically']].map(a=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)">${esc(a[0])}<br><span class="small muted">${esc(a[1])}</span></div>`).join('')}</div></div></div>`;
+    <div class="card"><b>Recent activity</b><div style="margin-top:8px">${[['Tiana Brooks passed the final test (100%)','Certificate emailed'],['Nia Jackson enrolled in The Master Lash Course','Paid in full via Stripe'],['Mariah Lopez sent you a message','"Is 40% humidity too low?"'],['Brianna Wells finished 7.4 Volume Set','80% complete'],['Ashley Nguyen hasn\'t logged in for 7 days','Reminder email sent automatically']].map(a=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)">${esc(a[0])}<br><span class="small muted">${esc(a[1])}</span></div>`).join('')}</div></div></div>`;
   }
   else if(v==='students'){
     m.innerHTML=head('Students',STUDENTS.length+' enrolled · sample names')+`<div class="card" style="padding:8px 16px"><div class="scroll"><table class="stack"><thead><tr><th>Student</th><th>Enrollment</th><th>Progress</th><th>Status</th><th>Last active</th><th></th></tr></thead><tbody>${STUDENTS.map((s,i)=>`<tr><td data-l="Student"><b style="font-weight:500">${esc(s.n)}</b></td><td data-l="Enrollment">${tier(s.t).n}</td><td data-l="Progress"><div style="display:flex;gap:8px;align-items:center;min-width:120px"><div class="meter" style="flex:1"><i style="width:${s.p}%"></i></div><span class="small" style="white-space:nowrap">${s.p}%</span></div></td><td data-l="Status">${statusOf(s)}</td><td data-l="Last active" style="white-space:nowrap">${esc(s.last)}</td><td><button class="btn ghost sm" data-msg="${i}">Message</button></td></tr>`).join('')}</tbody></table></div></div>`;
@@ -914,7 +997,7 @@ function renderAdmin(){
   else if(v==='certs'){
     m.innerHTML=head('Certificates',cert+' issued · auto-issue is on')+`<div class="two" style="align-items:start"><div>${certHTML('Daniela Cruz','February 14, 2027','LRA-2027-0118')}</div>
     <div class="card"><b>Rules</b><div style="display:grid;gap:14px;margin-top:12px"><label class="switch"><input type="checkbox" checked>Issue automatically on passing the test</label><label class="switch"><input type="checkbox" checked>Email the PDF to the student</label><label class="switch"><input type="checkbox" checked>Public verification page</label><label class="switch"><input type="checkbox">Require practice-set approval first (add-on)</label></div>
-    <label class="f" for="cPre">Certificate ID prefix</label><input type="text" id="cPre" value="LRA-2027-"><label class="f" for="cTitle">Course title on certificate</label><input type="text" id="cTitle" value="Classic Lash Extension Certification"></div></div>
+    <label class="f" for="cPre">Certificate ID prefix</label><input type="text" id="cPre" value="LRA-2027-"><label class="f" for="cTitle">Course title on certificate</label><input type="text" id="cTitle" value="The Master Lash Course"></div></div>
     <form class="card" id="reiss" style="margin-top:18px"><b>Correct a name and reissue</b><p class="small muted" style="margin:4px 0 10px">Names print exactly as the student typed them. Fix a typo here and a new PDF is emailed; the verification ID stays the same.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><select id="reWho" style="flex:1 1 200px" aria-label="Graduate">${STUDENTS.filter(s=>s.p>=100).map(s=>`<option>${esc(s.n)}</option>`).join('')}</select><input type="text" id="reName" placeholder="Corrected name" style="flex:1 1 200px" aria-label="Corrected name"><button class="btn">Reissue</button></div></form>`;
     $('#reiss').onsubmit=e=>{e.preventDefault();const w=$('#reWho').value,nn=$('#reName').value.trim();if(!nn)return;const st=STUDENTS.find(s=>s.n===w);if(st)st.n=nn;renderAdmin();toast('Certificate reissued to '+nn+' and emailed')};
   }
@@ -952,7 +1035,7 @@ function renderAdmin(){
     m.innerHTML=head('Sales & payments','Payments go straight to your own '+S.proc+' account.')+
     `<div class="kpis"><div class="kpi"><span class="muted small">Gross sales</span><strong>${money(rev)}</strong></div><div class="kpi"><span class="muted small">Est. card fees (2.9% + 30¢)</span><strong>${money(rev*.029+STUDENTS.length*.3)}</strong></div><div class="kpi"><span class="muted small">Platform fee</span><strong>$0</strong></div></div>
     <div class="card" style="margin-top:16px;padding:8px 16px"><div class="scroll"><table class="stack"><thead><tr><th>Student</th><th>Product</th><th class="num">Amount</th><th>Status</th><th></th></tr></thead><tbody>${tx.map(s=>`<tr><td data-l="Student">${esc(s.n)}</td><td data-l="Product">${tier(s.t).n}</td><td data-l="Amount" class="num">${money(tier(s.t).p)}</td><td data-l="Status"><span class="chip ok">Paid</span></td><td><button class="btn ghost sm" data-refund>Refund</button></td></tr>`).join('')}</tbody></table></div></div>
-    <div class="card" style="margin-top:16px"><b>Kits to ship</b> <span class="chip">${S.orders.filter(o=>o.st==='To ship').length} waiting</span><p class="small muted" style="margin:4px 0 6px">Every kit package or add-on lands here with the address the student entered at checkout.</p>${S.orders.map((o,i)=>`<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center"><div><b style="font-weight:500">${esc(o.n)}</b> · <span class="small">${esc(tier(o.t).n)}</span><br><span class="small muted">${esc(o.addr)}</span>${o.trk?`<br><span class="small muted">${esc(o.trk)}</span>`:''}</div>${o.st==='Shipped'?'<span class="chip ok">Shipped</span>':`<form data-ship="${i}" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><input type="text" placeholder="Tracking number" aria-label="Tracking number" style="width:190px"><button class="btn sm">Mark shipped</button></form>`}</div>`).join('')}</div>
+    <div class="card" style="margin-top:16px"><b>Kits to ship</b> <span class="chip lock">${S.orders.length?S.orders.filter(o=>o.st==='To ship').length+' waiting':'Off for launch'}</span><p class="small muted" style="margin:4px 0 6px">${S.orders.length?'Every kit order lands here with the address the student entered at checkout.':'Student kits are off for launch. Turn on a kit package in Packages &amp; pricing and orders appear here.'}</p>${S.orders.map((o,i)=>`<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center"><div><b style="font-weight:500">${esc(o.n)}</b> · <span class="small">${esc(tier(o.t).n)}</span><br><span class="small muted">${esc(o.addr)}</span>${o.trk?`<br><span class="small muted">${esc(o.trk)}</span>`:''}</div>${o.st==='Shipped'?'<span class="chip ok">Shipped</span>':`<form data-ship="${i}" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><input type="text" placeholder="Tracking number" aria-label="Tracking number" style="width:190px"><button class="btn sm">Mark shipped</button></form>`}</div>`).join('')}</div>
     <div class="card" style="margin-top:16px"><b>Coupon codes</b><div style="margin-top:8px">${S.coupons.map(c=>`<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);flex-wrap:wrap"><span><b style="font-weight:600">${esc(c.c)}</b> · ${esc(c.d)}</span><span class="muted small">used ${c.u}×</span></div>`).join('')}</div>
     <form id="cpn" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><input type="text" id="cpnC" placeholder="NEWCODE" style="flex:1 1 150px" aria-label="Code"><input type="text" id="cpnD" placeholder="$25 off" style="flex:1 1 150px" aria-label="Discount"><button class="btn">Create</button></form></div>`;
     m.querySelectorAll('[data-ship]').forEach(f=>f.onsubmit=e=>{e.preventDefault();const o=S.orders[+f.dataset.ship],t=f.querySelector('input').value.trim();if(!t){toast('Add the tracking number first');return}o.st='Shipped';o.trk=t;renderAdmin();toast('Tracking emailed to '+o.n)});
@@ -963,7 +1046,7 @@ function renderAdmin(){
     m.innerHTML=head('Site settings','Brand, payments and add-ons.')+`<div class="two" style="align-items:start"><div class="card"><label class="f" style="margin-top:0" for="dom">Domain</label><input type="text" id="dom" value="thelashroomacademy.com">
     <label class="f" for="prc">Payment processor</label><p class="small muted" style="margin:0 0 6px">Your choice only. Students just see card, Apple Pay, Google Pay and payment plans.</p><select id="prc"><option${S.proc==='Stripe'?' selected':''}>Stripe</option><option${S.proc==='Square'?' selected':''}>Square</option></select>
     <label class="f" for="fbu">Private Facebook group link</label><input type="text" id="fbu" value="facebook.com/groups/thelashroomacademy">
-    <label class="f">Brand colours</label><div style="display:flex;gap:8px">${['#76575a','#3a231b','#f3e3dd','#a38f7e','#ffffff'].map(c=>`<span title="${c}" style="width:38px;height:38px;border-radius:50%;background:${c};border:1px solid var(--line)"></span>`).join('')}</div></div>
+    <label class="f">Brand colours</label><div style="display:flex;gap:8px">${['#6e3f2d','#3f2418','#f4ede7','#a5785f','#dfcbbe'].map(c=>`<span title="${c}" style="width:38px;height:38px;border-radius:50%;background:${c};border:1px solid var(--line)"></span>`).join('')}</div></div>
     <div class="card"><b>Add-ons</b><div style="display:grid;gap:14px;margin-top:12px"><label class="switch" style="justify-content:space-between;white-space:normal"><span style="color:var(--ink)">AI lash assistant in student portal</span><input type="checkbox" id="aiT"${S.ai_on?' checked':''}></label><label class="switch" style="justify-content:space-between;white-space:normal"><span style="color:var(--ink)">Practice-set photo review</span><input type="checkbox"></label><label class="switch" style="justify-content:space-between;white-space:normal"><span style="color:var(--ink)">Hybrid studio day (Acuity booking)</span><input type="checkbox"></label></div>
     <p class="small muted" style="margin-top:14px">Admin users: Paola (owner). Add an assistant with limited access any time.</p></div></div><p class="small muted" style="margin-top:12px">Sample domain and group link.</p>`;
     $('#prc').onchange=e=>{S.proc=e.target.value;toast('Checkout now uses '+S.proc)};
@@ -973,11 +1056,11 @@ function renderAdmin(){
 
 /* ---------- boot ---------- */
 const TOUR=[
- ['pitch','Overview','<b>Your academy at a glance.</b> What\'s built in, optional add-ons, the launch timeline and what it costs compared with Kajabi.'],
+ ['pitch','Overview','<b>Your academy at a glance.</b> Your full course outline, your lesson slides, what we agreed on Nov 30 and where the launch stands.'],
  ['sales','Sales page','<b>The page you share from Instagram.</b> Scroll through, try the free-guide sign-up, then tap Enroll on any package.'],
- ['checkout','Checkout','<b>What students see when they pay.</b> Switch packages and payment plans. Kit packages ask for a shipping address. Test mode: nothing is charged.'],
+ ['checkout','Checkout','<b>What students see when they pay.</b> Switch packages and payment plans. Test mode: nothing is charged.'],
  ['login','Student login','<b>How students get back in.</b> No passwords: an email link or a 6-digit code. Tap the button, or try code 482 913.'],
- ['portal','Student portal','<b>Your student\'s view.</b> Lessons unlock in order. Tap "Demo: complete all lessons" to jump to the final test and certificate.'],
+ ['portal','Student portal','<b>Your student\'s view.</b> All 25 lessons, unlocked in order. Open 2.2 for the Barbicide step, or tap "Demo: complete all lessons" to jump to the final test.'],
  ['admin','Your admin','<b>Your side of the academy.</b> Tap Sign in, then open Packages &amp; pricing, change a price and check the sales page.']
 ];
 function tourUpdate(v){
@@ -991,12 +1074,12 @@ function tourUpdate(v){
   $('#tourNext').onclick=()=>{location.hash=last?TOUR[0][0]:TOUR[i+1][0]};
   $('#tourBack').onclick=()=>{if(i>0)location.hash=TOUR[i-1][0]};
 }
-drawEye();renderBars();renderSales();route();
-let seen=false;try{seen=localStorage.getItem('lra-welcome')==='1'}catch(e){}
+renderParts();renderBars();renderSales();route();
+let seen=false;try{seen=localStorage.getItem('lra-welcome-v2')==='1'}catch(e){}
 if(!seen&&(location.hash===''||location.hash==='#pitch')){
-  $('#modalBody').innerHTML=`<div class="wel"><div class="script" style="font-size:44px;color:var(--cocoa);line-height:1.1">Welcome, Paola</div><p style="margin-top:10px">This is a working preview of your online academy. Click anything: nothing is charged and no emails go out.</p><ol>${TOUR.map(t=>`<li>${t[1]}</li>`).join('')}</ol><p class="small muted">Follow the bar at the bottom of the screen to go step by step. Course content and prices are samples until we film.</p><button class="btn" id="welGo" style="width:100%;margin-top:6px">Start the tour</button></div>`;
+  $('#modalBody').innerHTML=`<div class="wel"><img src="assets/monogram.png" alt="" style="width:90px;display:block;margin:0 auto"><div class="script rose" style="font-size:44px;line-height:1.1">Welcome, Paola</div><p style="margin-top:10px">This preview now follows your Master Lash Course outline and brand. Click anything: nothing is charged and no emails go out.</p><ol>${TOUR.map(t=>`<li>${t[1]}</li>`).join('')}</ol><p class="small muted">Follow the bar at the bottom of the screen to go step by step. Lesson videos and prices are placeholders until editing is done.</p><button class="btn" id="welGo" style="width:100%;margin-top:6px">Start the tour</button></div>`;
   $('#modal').classList.add('on');
-  $('#welGo').onclick=()=>{$('#modal').classList.remove('on');try{localStorage.setItem('lra-welcome','1')}catch(e){}};
+  $('#welGo').onclick=()=>{$('#modal').classList.remove('on');try{localStorage.setItem('lra-welcome-v2','1')}catch(e){}};
 }
 }
 </script>
