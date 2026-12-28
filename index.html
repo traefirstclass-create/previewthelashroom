@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Lash Room Academy Preview</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#3f2418">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LashRoom">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
@@ -196,6 +203,24 @@ summary{cursor:pointer;font-weight:500;font-size:17px}
 .play svg{width:28px;height:28px;margin-left:4px}
 .lessons{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;position:sticky;top:70px}
 .curr-intro{position:sticky;top:90px}
+.ngrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;align-items:start}
+#nFilter{flex-wrap:nowrap;overflow-x:auto;max-width:100%}#nFilter button{flex:none}
+.nbadge{margin-left:auto;min-width:22px;height:22px;padding:0 7px;border-radius:99px;background:#e9c7b3;color:var(--cocoa);font-size:12px;font-weight:600;display:inline-grid;place-items:center}
+.nbadge:empty{display:none}
+.nlist{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.nrow{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:14px;align-items:start;padding:14px 18px;border:0;border-bottom:1px solid var(--line);background:#fff;width:100%;text-align:left;color:var(--ink);cursor:pointer;font:inherit}
+.nrow:last-child{border-bottom:0}
+.nrow:hover{background:var(--paper)}
+.nrow.unread{background:#fbf3ee}
+.nrow.unread b{font-weight:600}
+.nrow b{font-weight:500}
+.nic{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--blush);color:var(--cocoa)}
+.nic svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7}
+.nmeta{display:flex;flex-direction:column;align-items:flex-end;gap:8px;white-space:nowrap}
+.ndot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.nday{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:14px 18px 6px;background:var(--paper);border-bottom:1px solid var(--line)}
+.nempty{padding:34px 18px;text-align:center;color:var(--muted)}
+.steps{margin:8px 0 0;padding-left:20px}.steps li{margin:4px 0}
 .lessons .hd{padding:16px 18px;border-bottom:1px solid var(--line)}
 .lessons button{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:#fff;padding:12px 16px;color:var(--ink);align-items:start;min-height:44px}
 .lessons button.cur{background:var(--blush)}
@@ -257,7 +282,7 @@ body{padding-bottom:84px}
 .mobile-tabs{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-width:900px){
- .pitch-top,.s-hero .in,.co,.course,.two{grid-template-columns:minmax(0,1fr)}
+ .pitch-top,.s-hero .in,.co,.course,.two,.ngrid{grid-template-columns:minmax(0,1fr)}
  .tiers{grid-template-columns:minmax(0,1fr)}
  .lessons,.curr-intro{position:static}
  .app{grid-template-columns:minmax(0,1fr)}
@@ -635,6 +660,7 @@ body{padding-bottom:84px}
     <aside class="side" id="aSide">
       <div class="logo"><span class="brand"><img src="assets/monogram.png" alt=""><span style="font-size:13px">THELASHROOM</span></span></div>
       <button data-a="overview" class="on"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Overview</button>
+      <button data-a="notes"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg>Notifications<span class="nbadge" id="nBadge"></span></button>
       <button data-a="students"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Students</button>
       <button data-a="builder"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Course builder</button>
       <button data-a="test"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4"/><path d="M5 4h14v16H5z"/></svg>Final test</button>
@@ -723,7 +749,20 @@ const S={student:{n:'Jasmine Rivera',e:'jasmine@example.com',t:'online'},done:ne
  fb:false,mods:LESSONS.filter(l=>l.type!=='cert').map(l=>({...l,lock:true,up:true})),
  coupons:[{c:'LAUNCH50',d:'$50 off',u:4},{c:'GRAD10',d:'10% off (graduate referral)',u:2}],
  auto:[{n:'Welcome email + portal login',on:true},{n:'Reminder if no login for 7 days',on:true},{n:'Nudge when stuck on a lesson for 14 days',on:true},{n:'Certificate + congratulations email',on:true},{n:'Abandoned checkout reminder (after 1 hour)',on:true},{n:'Ask graduates for a review',on:false}],
- ai_on:true
+ ai_on:true,
+ nfilter:'all',
+ push:{enroll:true,message:true,test:true,payment:true,progress:false,inactive:false},
+ notes:[
+  {id:1,k:'message',t:'Mariah Lopez sent you a message',d:'"Is 40% humidity too low for my adhesive?"',w:'12 min ago',day:'Today',read:false,go:'email'},
+  {id:2,k:'enroll',t:'Nia Jackson enrolled in The Master Lash Course',d:'$647 paid in full via Stripe',w:'1 hr ago',day:'Today',read:false,go:'students'},
+  {id:3,k:'test',t:'Tiana Brooks passed the final test',d:'Scored 100%. Certificate emailed automatically.',w:'3 hr ago',day:'Today',read:false,go:'certs'},
+  {id:4,k:'payment',t:'Payment plan installment received',d:'Kayla Simmons · payment 2 of 3 · $216',w:'5 hr ago',day:'Today',read:true,go:'sales'},
+  {id:5,k:'progress',t:'Brianna Wells finished 7.4 Volume Set',d:'80% through the course',w:'Yesterday, 6:40 pm',day:'Yesterday',read:false,go:'students'},
+  {id:6,k:'message',t:'Daniela Cruz replied in Messages',d:'"Thank you! Posting my hybrid set in the group tonight."',w:'Yesterday, 2:15 pm',day:'Yesterday',read:true,go:'email'},
+  {id:7,k:'inactive',t:'Ashley Nguyen hasn\'t logged in for 7 days',d:'Reminder email sent automatically',w:'Yesterday, 9:00 am',day:'Yesterday',read:true,go:'students'},
+  {id:8,k:'enroll',t:'Jordan Ellis enrolled with code LAUNCH50',d:'$597 · 3 monthly payments',w:'Feb 12',day:'Earlier this week',read:true,go:'students'},
+  {id:9,k:'payment',t:'Checkout started but not finished',d:'Reminder sent to sam.r@example.com after 1 hour',w:'Feb 11',day:'Earlier this week',read:true,go:'sales'}
+ ]
 };
 const tier=id=>TIERS.find(t=>t.id===id);
 const fmtDate=d=>d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
@@ -826,6 +865,7 @@ $('#coForm').addEventListener('submit',e=>{e.preventDefault();
   S.done=new Set();S.cur='1.1';S.passed=false;S.score=null;S.certDate='';S.certId='LRA-2027-0'+(150+STUDENTS.length);
   STUDENTS.push({n,t:S.tier,p:0,last:'Just now',wk:4});
   if(addr)S.orders.push({n,t:S.tier,addr,st:'To ship',trk:''});
+  addNote('enroll',n+' enrolled in '+tier(S.tier).n,money(tier(S.tier).p)+' · '+(S.plan==='full'?'paid in full':'payment plan'),'students');
   $('#modalBody').innerHTML=`<div class="script" style="font-size:44px;color:var(--cocoa)">Welcome, ${esc(n.split(' ')[0])}</div><p>Payment received. You're signed in now, and a sign-in link for next time was sent to <b>${esc(em)}</b>.</p>${addr?`<p class="small">Your kit ships to ${esc(addr)}. Tracking comes by email.</p>`:''}<p class="small muted">Behind the scenes: student account created, welcome email queued${addr?', kit order added to your shipping list':''}, and the student shows up in your admin.</p><button class="btn" id="goPortal" style="margin-top:10px">Open my course</button>`;
   $('#modal').classList.add('on');
   $('#goPortal').onclick=()=>{$('#modal').classList.remove('on');S.pview='course';location.hash='portal'};
@@ -896,7 +936,7 @@ function renderPortal(){
      <div class="card"><b>Paola Martinez</b> <span class="small muted">usually replies within a day</span><div class="chat" id="chat" style="margin-top:12px">${S.msgs.map(x=>`<div class="msg${x.me?' me':''}">${esc(x.t)}<small>${esc(x.w)}</small></div>`).join('')}</div>
      <form class="send" id="msgForm"><input type="text" id="msgIn" placeholder="Write a message to Paola" aria-label="Message"><button class="btn">Send</button></form></div>`;
     $('#chat').scrollTop=1e5;
-    $('#msgForm').onsubmit=e=>{e.preventDefault();const v=$('#msgIn').value.trim();if(!v)return;S.msgs.push({me:true,t:v,w:'You · just now'});renderPortal();toast('Sent. You get an email and see it in your admin.')};
+    $('#msgForm').onsubmit=e=>{e.preventDefault();const v=$('#msgIn').value.trim();if(!v)return;S.msgs.push({me:true,t:v,w:'You · just now'});addNote('message',S.student.n+' sent you a message','"'+v.slice(0,90)+'"','email');renderPortal();toast('Sent. You get a notification and see it in your admin.')};
   }
   else if(S.pview==='community'){
     m.innerHTML=`<h1 style="font-size:40px">Community</h1><div class="two" style="margin-top:18px"><div class="card"><span class="chip">Private Facebook group</span><h3 style="margin-top:10px">The Lash Room Academy Students</h3><p class="muted">Share practice photos, get feedback from Paola and connect with other students. Members are approved against the enrollment list.</p><button class="btn" id="fbBtn"${S.fb?' disabled':''}>${S.fb?'Request sent':'Request to join'}</button><p class="small muted" style="margin-top:10px" id="fbMsg">${S.fb?'Paola will approve you once your enrollment email is matched.':''}</p></div>
@@ -948,7 +988,7 @@ function bindCourse(L,idx){
       if(ans<QUIZ.length){$('#qErr').textContent='Answer all '+QUIZ.length+' questions first.';return}
       const cn=$('#certName').value.trim();if(!cn){$('#qErr').textContent='Add the name for your certificate.';return}
       S.student.n=cn;
-      S.score=Math.round(right/QUIZ.length*100);S.passed=S.score>=S.pass;
+      S.score=Math.round(right/QUIZ.length*100);S.passed=S.score>=S.pass;if(S.passed)addNote('test',S.student.n+' passed the final test','Scored '+S.score+'%. Certificate emailed automatically.','certs');
       if(S.passed){S.done.add('test');stampCert();toast('Passed! Certificate issued and emailed.')}
       renderPortal();window.scrollTo(0,0)};
   }
@@ -960,11 +1000,54 @@ $('#pSide').addEventListener('click',e=>{const b=e.target.closest('button[data-p
 $('#loginForm').addEventListener('submit',e=>{e.preventDefault();S.authed=true;renderAdmin()});
 $('#logout').addEventListener('click',()=>{S.authed=false;renderAdmin()});
 $('#aSide').addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b)return;S.aview=b.dataset.a;renderAdmin()});
+/* ---------- notifications ---------- */
+const NK={enroll:['Enrollments','<path d="M12 5v14M5 12h14"/>'],message:['Messages','<path d="M4 5h16v11H8l-4 4z"/>'],test:['Tests &amp; certificates','<circle cx="12" cy="9" r="5"/><path d="M9 13l-2 8 5-3 5 3-2-8"/>'],payment:['Payments','<path d="M3 7h18v10H3z"/><path d="M3 11h18"/>'],progress:['Student progress','<path d="M4 20V10M10 20V4M16 20v-7"/>'],inactive:['Inactive students','<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>']};
+const unread=()=>S.notes.filter(n=>!n.read).length;
+function updateBadge(){const u=unread(),b=$('#nBadge');if(b)b.textContent=u||'';if('setAppBadge' in navigator){try{u?navigator.setAppBadge(u):navigator.clearAppBadge()}catch(_){}}}
+const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const pushReady=()=>'Notification' in window&&Notification.permission==='granted';
+async function swReg(){if(!('serviceWorker' in navigator))return null;try{return await navigator.serviceWorker.register('/sw.js')}catch(_){return null}}
+async function sendPush(n){
+  if(!pushReady()||!S.push[n.k])return false;
+  const opt={body:n.d,tag:'lra-'+n.id,icon:'/assets/icon-192.png',badge:'/assets/icon-192.png',data:{url:'/#admin',id:n.id}};
+  const r=await swReg();
+  try{if(r){await navigator.serviceWorker.ready;await r.showNotification(n.t,opt)}else new Notification(n.t,opt);return true}catch(_){return false}
+}
+function addNote(k,title,detail,go){
+  const n={id:Date.now()+Math.random(),k,t:title,d:detail,w:'Just now',day:'Today',read:false,go};
+  S.notes.unshift(n);updateBadge();
+  if(location.hash==='#admin'&&S.authed&&S.aview==='notes')renderAdmin();
+  sendPush(n);
+  return n;
+}
+function openNote(id){const n=S.notes.find(x=>String(x.id)===String(id));if(!n)return;n.read=true;updateBadge();S.aview=n.go||'notes';renderAdmin();window.scrollTo(0,0)}
+function notesHTML(){
+  const f=S.nfilter,list=S.notes.filter(n=>f==='all'?true:f==='unread'?!n.read:n.k===f);
+  let day='',rows='';
+  list.forEach(n=>{if(n.day!==day){day=n.day;rows+=`<div class="nday">${esc(day)}</div>`}
+    rows+=`<button class="nrow${n.read?'':' unread'}" data-note="${n.id}" type="button"><span class="nic"><svg viewBox="0 0 24 24">${NK[n.k][1]}</svg></span><span><b>${esc(n.t)}</b><br><span class="small muted">${esc(n.d)}</span></span><span class="nmeta"><span class="small muted">${esc(n.w)}</span>${n.read?'':'<span class="ndot" aria-label="Unread"></span>'}</span></button>`});
+  return rows||`<div class="nempty">${f==='unread'?'You\'re all caught up.':'Nothing here yet.'}</div>`;
+}
+function pushCardHTML(){
+  const sup='Notification' in window&&'serviceWorker' in navigator,perm=sup?Notification.permission:'unsupported',inst=isStandalone();
+  const ios=/iP(hone|ad|od)/.test(navigator.userAgent);
+  let status,action='';
+  if(perm==='granted'){status='<span class="chip ok">On for this device</span>';action='<button class="btn ghost sm" id="pushTest" type="button">Send a test notification</button>'}
+  else if(perm==='denied'){status='<span class="chip lock">Blocked</span>';action='<p class="small muted" style="margin:0">Notifications are blocked for this site. Turn them back on in your phone or browser settings, then reload.</p>'}
+  else if(ios&&!inst){status='<span class="chip lock">Add to Home Screen first</span>';action='<p class="small muted" style="margin:0">On iPhone, push notifications work once the admin is on your Home Screen.</p>'}
+  else if(!sup){status='<span class="chip lock">Not supported here</span>';action='<p class="small muted" style="margin:0">This browser can\'t show push notifications. Open the admin in Safari on iPhone or Chrome on Android.</p>'}
+  else{status='<span class="chip">Off</span>';action='<button class="btn sm" id="pushOn" type="button">Turn on push notifications</button>'}
+  return `<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><b>Push notifications</b>${status}</div>
+  <p class="small muted" style="margin:6px 0 12px">Get an alert on your phone the moment something happens, even when the app is closed.</p>${action}
+  ${inst?'':`<div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line)"><b class="small" style="font-weight:600">Add the admin to your Home Screen</b><ol class="steps small muted"><li><b>iPhone (Safari):</b> tap Share, then <b>Add to Home Screen</b>, then Add.</li><li><b>Android (Chrome):</b> tap the ⋮ menu, then <b>Add to Home screen</b> or <b>Install app</b>.</li><li>Open TheLashRoom from your Home Screen, sign in, and tap <b>Turn on push notifications</b>.</li></ol></div>`}
+  <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line)"><b class="small" style="font-weight:600">Send me a push for</b><div style="display:grid;gap:12px;margin-top:10px">${Object.keys(NK).map(k=>`<label class="switch" style="justify-content:space-between;white-space:normal"><span style="color:var(--ink)">${NK[k][0]}</span><input type="checkbox" data-pk="${k}"${S.push[k]?' checked':''}></label>`).join('')}</div>
+  <p class="small muted" style="margin:12px 0 0">Everything still shows up in this list, whatever you choose here.</p></div></div>`;
+}
 const statusOf=s=>s.p>=100?'<span class="chip ok">Certified</span>':s.p===0?'<span class="chip lock">Not started</span>':'<span class="chip">In progress</span>';
 function renderAdmin(){
   $('#aLogin').style.display=S.authed?'none':'grid';$('#aApp').style.display=S.authed?'grid':'none';
   if(!S.authed)return;
-  $$('#aSide button[data-a]').forEach(b=>b.classList.toggle('on',b.dataset.a===S.aview));
+  $$('#aSide button[data-a]').forEach(b=>b.classList.toggle('on',b.dataset.a===S.aview));updateBadge();
   const m=$('#aMain'),v=S.aview,rev=STUDENTS.reduce((a,s)=>a+tier(s.t).p,0),cert=STUDENTS.filter(s=>s.p>=100).length,avg=Math.round(STUDENTS.reduce((a,s)=>a+s.p,0)/STUDENTS.length);
   const head=(t,sub)=>`<h1 style="font-size:clamp(30px,4vw,40px)">${t}</h1><p class="muted small" style="margin:6px 0 20px">${sub}</p>`;
   if(v==='overview'){
@@ -972,7 +1055,26 @@ function renderAdmin(){
     m.innerHTML=head('Good morning, Paola','Sample launch month (February 2027). Live numbers replace these once students enroll.')+
     `<div class="kpis"><div class="kpi"><span class="muted small">Course revenue</span><strong>${money(rev)}</strong></div><div class="kpi"><span class="muted small">Students enrolled</span><strong>${STUDENTS.length}</strong></div><div class="kpi"><span class="muted small">Average progress</span><strong>${avg}%</strong></div><div class="kpi"><span class="muted small">Certificates issued</span><strong>${cert}</strong></div></div>
     <div class="two" style="margin-top:18px"><div class="card"><b>Enrollments by launch week</b><p class="small muted" style="margin:2px 0 0">One promo reel went out each week</p><div class="wk">${wk.map((n,i)=>`<div><b>${n}</b><i style="height:${(n/mx*100).toFixed(0)}%"></i>Week ${i+1}</div>`).join('')}</div></div>
-    <div class="card"><b>Recent activity</b><div style="margin-top:8px">${[['Tiana Brooks passed the final test (100%)','Certificate emailed'],['Nia Jackson enrolled in The Master Lash Course','Paid in full via Stripe'],['Mariah Lopez sent you a message','"Is 40% humidity too low?"'],['Brianna Wells finished 7.4 Volume Set','80% complete'],['Ashley Nguyen hasn\'t logged in for 7 days','Reminder email sent automatically']].map(a=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)">${esc(a[0])}<br><span class="small muted">${esc(a[1])}</span></div>`).join('')}</div></div></div>`;
+    <div class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center"><b>Recent activity</b><button class="btn ghost sm" data-a-go="notes" type="button">See all${unread()?' ('+unread()+' unread)':''}</button></div><div style="margin-top:8px">${S.notes.slice(0,5).map(a=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)">${a.read?'':'<span class="ndot" style="display:inline-block;margin-right:8px;vertical-align:middle"></span>'}${esc(a.t)}<br><span class="small muted">${esc(a.d)} · ${esc(a.w)}</span></div>`).join('')}</div></div></div>`;
+    m.querySelectorAll('[data-a-go]').forEach(b=>b.onclick=()=>{S.aview=b.dataset.aGo;renderAdmin()});
+  }
+  else if(v==='notes'){
+    const u=unread();
+    m.innerHTML=head('Notifications',u?u+' unread · sample activity':'All caught up · sample activity')+
+    `<div class="ngrid"><div>
+      <div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px"><div class="seg" id="nFilter">${[['all','All'],['unread','Unread'+(u?' ('+u+')':'')],['enroll','Enrollments'],['message','Messages'],['test','Tests']].map(x=>`<button type="button" data-f="${x[0]}"${S.nfilter===x[0]?' class="on"':''}>${x[1]}</button>`).join('')}</div>
+      <button class="btn ghost sm" id="nAll" type="button"${u?'':' disabled'}>Mark all as read</button></div>
+      <div class="nlist">${notesHTML()}</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center"><button class="btn ghost sm" id="nSim" type="button">Demo: simulate a new enrollment</button><span class="small muted">Adds one to the list and sends a push if they're on.</span></div>
+    </div><div>${pushCardHTML()}</div></div>`;
+    $('#nFilter').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.nfilter=b.dataset.f;renderAdmin()};
+    $('#nAll').onclick=()=>{S.notes.forEach(n=>n.read=true);updateBadge();renderAdmin();toast('All notifications marked as read')};
+    m.querySelectorAll('[data-note]').forEach(b=>b.onclick=()=>openNote(b.dataset.note));
+    m.querySelectorAll('[data-pk]').forEach(c=>c.onchange=()=>{S.push[c.dataset.pk]=c.checked});
+    const NAMES=['Kiara Thompson','Alexis Moreno','Jade Carter','Sofia Ramirez','Imani Brooks'];
+    $('#nSim').onclick=async()=>{const nm=NAMES[S.notes.length%NAMES.length];addNote('enroll',nm+' enrolled in The Master Lash Course','$647 paid in full via Stripe','students');toast(pushReady()&&S.push.enroll?'New enrollment. Check your phone for the push.':'New enrollment added to your notifications')};
+    const on=$('#pushOn');if(on)on.onclick=async()=>{const r=await swReg();const p=await Notification.requestPermission();renderAdmin();if(p==='granted'){if(r)await navigator.serviceWorker.ready;sendPush({id:'welcome',k:'enroll',t:'Notifications are on',d:'You\'ll get an alert here for new enrollments, messages and more.'});toast('Push notifications are on for this device')}else toast('Notifications weren\'t allowed. You can change this in your settings.')};
+    const tst=$('#pushTest');if(tst)tst.onclick=async()=>{const ok=await sendPush({id:'test'+Date.now(),k:Object.keys(S.push).find(k=>S.push[k])||'enroll',t:'Test notification',d:'This is how alerts from your academy will look.'});toast(ok?'Test sent. Check your notifications.':'Turn on at least one alert type below first')};
   }
   else if(v==='students'){
     m.innerHTML=head('Students',STUDENTS.length+' enrolled · sample names')+`<div class="card" style="padding:8px 16px"><div class="scroll"><table class="stack"><thead><tr><th>Student</th><th>Enrollment</th><th>Progress</th><th>Status</th><th>Last active</th><th></th></tr></thead><tbody>${STUDENTS.map((s,i)=>`<tr><td data-l="Student"><b style="font-weight:500">${esc(s.n)}</b></td><td data-l="Enrollment">${tier(s.t).n}</td><td data-l="Progress"><div style="display:flex;gap:8px;align-items:center;min-width:120px"><div class="meter" style="flex:1"><i style="width:${s.p}%"></i></div><span class="small" style="white-space:nowrap">${s.p}%</span></div></td><td data-l="Status">${statusOf(s)}</td><td data-l="Last active" style="white-space:nowrap">${esc(s.last)}</td><td><button class="btn ghost sm" data-msg="${i}">Message</button></td></tr>`).join('')}</tbody></table></div></div>`;
@@ -1063,7 +1165,7 @@ const TOUR=[
  ['checkout','Checkout','<b>What students see when they pay.</b> Switch packages and payment plans. Test mode: nothing is charged.'],
  ['login','Student login','<b>How students get back in.</b> No passwords: an email link or a 6-digit code. Tap the button, or try code 482 913.'],
  ['portal','Student portal','<b>Your student\'s view.</b> All 25 lessons, unlocked in order. Open 2.2 for the Barbicide step, or tap "Demo: complete all lessons" to jump to the final test.'],
- ['admin','Your admin','<b>Your side of the academy.</b> Tap Sign in, then open Packages &amp; pricing, change a price and check the sales page.']
+ ['admin','Your admin','<b>Your side of the academy.</b> Tap Sign in, then open Notifications to see everything in one place and turn on alerts for your phone.']
 ];
 function tourUpdate(v){
   const i=Math.max(0,TOUR.findIndex(t=>t[0]===v));
@@ -1077,7 +1179,11 @@ function tourUpdate(v){
   $('#tourBack').onclick=()=>{if(i>0)location.hash=TOUR[i-1][0]};
 }
 renderParts();renderBars();renderSales();route();
+updateBadge();
+if('serviceWorker' in navigator){swReg();navigator.serviceWorker.addEventListener('message',e=>{if(e.data&&e.data.type==='open-notification'){S.authed=true;S.aview='notes';location.hash==='#admin'?renderAdmin():location.hash='admin'}})}
+if(isStandalone()&&!location.hash)location.hash='admin';
 let seen=false;try{seen=localStorage.getItem('lra-welcome-v2')==='1'}catch(e){}
+if(isStandalone())seen=true;
 if(!seen&&(location.hash===''||location.hash==='#pitch')){
   $('#modalBody').innerHTML=`<div class="wel"><img src="assets/monogram.png" alt="" style="width:90px;display:block;margin:0 auto"><div class="script rose" style="font-size:44px;line-height:1.1">Welcome, Paola</div><p style="margin-top:10px">This preview now follows your Master Lash Course outline and brand. Click anything: nothing is charged and no emails go out.</p><ol>${TOUR.map(t=>`<li>${t[1]}</li>`).join('')}</ol><p class="small muted">Follow the bar at the bottom of the screen to go step by step. Lesson videos and prices are placeholders until editing is done.</p><button class="btn" id="welGo" style="width:100%;margin-top:6px">Start the tour</button></div>`;
   $('#modal').classList.add('on');
