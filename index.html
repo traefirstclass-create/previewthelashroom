@@ -1171,7 +1171,7 @@ function tourUpdate(v){
   const i=Math.max(0,TOUR.findIndex(t=>t[0]===v));
   $('#tourN').innerHTML='Step '+(i+1)+' of '+TOUR.length+'<span class="tn"> · '+TOUR[i][1]+'</span>';
   $('#tourDots').innerHTML=TOUR.map((t,j)=>`<i class="${j<=i?'on':''}"></i>`).join('');
-  $('#tourTip').innerHTML=TOUR[i][2]+(i===TOUR.length-1?' <span class="muted">That\'s the full tour. Send Trae your notes and questions.</span>':'');
+  $('#tourTip').innerHTML=TOUR[i][2]+(i===TOUR.length-1?' <span class="muted">That\'s the full tour. Send me your notes and questions.</span>':'');
   $('#tourBack').disabled=i===0;
   const last=i===TOUR.length-1;
   $('#tourNext').innerHTML=last?'Start over':'Next<span class="tn">: '+TOUR[i+1][1]+'</span>';
